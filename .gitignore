@@ -1,0 +1,42 @@
+# Godot generated cache
+.godot/
+
+# Exported builds
+builds/
+exports/
+*.apk
+*.aab
+
+# Secrets and signing files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.mobileprovision
+export_credentials.cfg
+
+# Local scratch and tools
+work/
+# Godot scans documentation images, but they are not game resources.
+docs/**/*.png.import
+__pycache__/
+*.pyc
+# User-requested First Cut images for local testing; kept outside Git history.
+assets/local_first_cut/
+# Pose-derived cowboy atlases are reproducible local test adaptations.
+assets/local_cowboy/
+*.log
+*.tmp
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Design source import sidecars are not runtime resources.
+/docs/**/*.import
+.superpowers/

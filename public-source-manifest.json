@@ -1,0 +1,2046 @@
+{
+  "format": 1,
+  "kind": "mit-source-without-first-cut-pixels",
+  "costumes": [
+    "current",
+    "orig_cyber",
+    "orig_western",
+    "orig_ronin",
+    "orig_wasteland",
+    "orig_gothic"
+  ],
+  "files": {
+    ".editorconfig": {
+      "size": 239,
+      "sha256": "7b67a9493c568aa868175756bdf1072154edce761cd7a937bf5c5ad3d93793fb"
+    },
+    ".gitattributes": {
+      "size": 405,
+      "sha256": "efa4764feb60271941700619b058bcfe365112c333d253618abd848531204a10"
+    },
+    ".gitignore": {
+      "size": 697,
+      "sha256": "122fa0feb5c3e3ea87c6c403caf6a16fa39cf82df7f3e4769774965fe77039bb"
+    },
+    "addons/gut/autofree.gd": {
+      "size": 2742,
+      "sha256": "ec4cfa1f327726153ce2d31428d0a2c0155c942473e262c082ff43bad3aa9288"
+    },
+    "addons/gut/autofree.gd.uid": {
+      "size": 20,
+      "sha256": "6096fa3d9357bffcc1637c7e6a13c50e51a3f4b52b1d8c4815dbc5e88e604642"
+    },
+    "addons/gut/awaiter.gd": {
+      "size": 5670,
+      "sha256": "94b76995e3e9d647b36ce2f724eba11860675b621a23e918604da71e958113ca"
+    },
+    "addons/gut/awaiter.gd.uid": {
+      "size": 20,
+      "sha256": "380fb96f73448c9c5fe79d70ff25556738600b0af4419e36bfff0c65d21c2b5f"
+    },
+    "addons/gut/cli/change_project_warnings.gd": {
+      "size": 8325,
+      "sha256": "37e01b834657f0a5f1d2c240c0ac73bcdf98c835f642ddb971727daee13224e5"
+    },
+    "addons/gut/cli/change_project_warnings.gd.uid": {
+      "size": 19,
+      "sha256": "320ea6ca480345a517e8f81b0252becbe09cdd0ed72e286bff56441d21e12b90"
+    },
+    "addons/gut/cli/gut_cli.gd": {
+      "size": 14223,
+      "sha256": "bc804b16d8827a00da5ac144450b18e373823055f17ff20021a3fee67471d0ed"
+    },
+    "addons/gut/cli/gut_cli.gd.uid": {
+      "size": 20,
+      "sha256": "8ca6265ffe1a765bbd771234753c2744f183fffdeb80e27010aef01fe49e1663"
+    },
+    "addons/gut/cli/optparse.gd": {
+      "size": 23806,
+      "sha256": "569a60644bbd3371773f57a5f6b5db053208ae8e779484f247461f9817058923"
+    },
+    "addons/gut/cli/optparse.gd.uid": {
+      "size": 20,
+      "sha256": "875d5a35defbe1d098b5f0037c36713ad9ac904d3edf8c020516767481083e0f"
+    },
+    "addons/gut/collected_script.gd": {
+      "size": 5399,
+      "sha256": "83712048b74c6d474641d7663ab10a9aa57233824e0a5d4e3583ed7cfcb5b30b"
+    },
+    "addons/gut/collected_script.gd.uid": {
+      "size": 20,
+      "sha256": "caffbc32c5d6e6fc347ea7d616b8cae8f430b896d6ea77c23be78923454242f5"
+    },
+    "addons/gut/collected_test.gd": {
+      "size": 3105,
+      "sha256": "1792b9b8ffbef403aec2cdb1ff2a6724e17c96c5173430d6de27bfbf6013171f"
+    },
+    "addons/gut/collected_test.gd.uid": {
+      "size": 20,
+      "sha256": "414c3b15b51f96e4986660f7555056f420ace9bac65e672c44bc9354f97fc4a2"
+    },
+    "addons/gut/comparator.gd": {
+      "size": 3315,
+      "sha256": "25587cb670b1a3871cea2b08ceb8c444273c21e566d1b34fa1d3083d0e128f20"
+    },
+    "addons/gut/comparator.gd.uid": {
+      "size": 20,
+      "sha256": "8265b76ad57ebbc7001e155704174538c50695ddbb369e91c5883826d24313f4"
+    },
+    "addons/gut/compare_result.gd": {
+      "size": 1170,
+      "sha256": "dd0a48a1d681bbe7277ccdedb2882265c8a6542c163d4dd86d56f1cda71438a9"
+    },
+    "addons/gut/compare_result.gd.uid": {
+      "size": 20,
+      "sha256": "2cedfbb95fc5e35cb1d79e37d74b12a5a468c6bb38f4004e7abc19a6cea3a5bd"
+    },
+    "addons/gut/diff_formatter.gd": {
+      "size": 1534,
+      "sha256": "d500427868b0c942cb0c2abd3f170062e9203f9c006c4d8158d91215e9081aba"
+    },
+    "addons/gut/diff_formatter.gd.uid": {
+      "size": 20,
+      "sha256": "b0ba8e79fd578b55a213cb735c8344aa94bf302123c078798c78975501016be4"
+    },
+    "addons/gut/diff_tool.gd": {
+      "size": 3562,
+      "sha256": "58ab9c8ed85f10484eb984ca2b00156997ffc48f8fedc0c260f2a8be70773456"
+    },
+    "addons/gut/diff_tool.gd.uid": {
+      "size": 20,
+      "sha256": "a7d312c3683d53852cbfd400d716ea162dc70bcf626d598fa94a4d46de565df8"
+    },
+    "addons/gut/double_templates/double_data_template.txt": {
+      "size": 657,
+      "sha256": "901a12d9c58ae9b18003d11814df24eae2d533c72224201ecedee40c33832a18"
+    },
+    "addons/gut/double_templates/function_template.txt": {
+      "size": 291,
+      "sha256": "13fc9dac4c523419b2a4957c949488448e39b35671fdae05edc6887d7db1183b"
+    },
+    "addons/gut/double_templates/init_template.txt": {
+      "size": 93,
+      "sha256": "c8acd3126abb1052740a016ce98574ef70c97a9bb165cceb09614d4cb6a328c4"
+    },
+    "addons/gut/double_templates/script_template.txt": {
+      "size": 563,
+      "sha256": "4557671c1dd3b37766963c74fcfe54188166460a6dbcdffde28e8c206fab3492"
+    },
+    "addons/gut/double_templates/singleton_template.txt": {
+      "size": 418,
+      "sha256": "ec4ddb96c03edeed6735a34886310d96547a786209fe3ed83ca93b8a4b5c44ad"
+    },
+    "addons/gut/double_tools.gd": {
+      "size": 2415,
+      "sha256": "74a55ba8f57dc163604832f02723aa9f0394eed1aed3fa240c64bea0953ece71"
+    },
+    "addons/gut/double_tools.gd.uid": {
+      "size": 19,
+      "sha256": "23edd693694aed953f6968d8326d2d4828759da0ec498b20c3a8115cac7b2bca"
+    },
+    "addons/gut/doubler.gd": {
+      "size": 11565,
+      "sha256": "c50a30fa54a98e088c3e147e4f04c61810aa1d91720c8588c27c2636d8d5fbc5"
+    },
+    "addons/gut/doubler.gd.uid": {
+      "size": 20,
+      "sha256": "d35aa30dc79db950dbff8137d3827a885b66e30e993d2ab4edc2142606cb447a"
+    },
+    "addons/gut/dynamic_gdscript.gd": {
+      "size": 1154,
+      "sha256": "031a48b3a9b3335c227f5e4a3c1b041657ac5d088546c581fcffd8a8432370a0"
+    },
+    "addons/gut/dynamic_gdscript.gd.uid": {
+      "size": 20,
+      "sha256": "d996fe49aaa2edf3e9a7d74ffe18f277c08777eb51da4ca667826deb1c6bf4a2"
+    },
+    "addons/gut/editor_caret_context_notifier.gd": {
+      "size": 7720,
+      "sha256": "20bb7fd94b8293ebacd68d49256afe38ab665ad7dfd8b5d6290f48f5b7dc7ca1"
+    },
+    "addons/gut/editor_caret_context_notifier.gd.uid": {
+      "size": 20,
+      "sha256": "b276829969b5d338d574d61ec8a7793c055a8b4ffcf26c79e36d39fade327e27"
+    },
+    "addons/gut/error_tracker.gd": {
+      "size": 5854,
+      "sha256": "ea3567b72725fb0eaac25074708378d5f4fadd741032ce0a93f9e41652cdc9f3"
+    },
+    "addons/gut/error_tracker.gd.uid": {
+      "size": 19,
+      "sha256": "d2e0e67060366447d25671e95445dd65e83dc41c182f4ccecb468d06339afdd8"
+    },
+    "addons/gut/fonts/AnonymousPro-Bold.ttf": {
+      "size": 107624,
+      "sha256": "886c150f2aa1d4b1cc23bce0b77d68ed36d5a42e0ff3f0e97748edd7623087c2"
+    },
+    "addons/gut/fonts/AnonymousPro-Bold.ttf.import": {
+      "size": 793,
+      "sha256": "bc13eae9cba496384c5297143cdcd6faa97a9e446bc021c56bc3abc16720c1c6"
+    },
+    "addons/gut/fonts/AnonymousPro-BoldItalic.ttf": {
+      "size": 95872,
+      "sha256": "a421794367245363a89fd2804a19969212ebd6a9cef076bb825accb39a27e121"
+    },
+    "addons/gut/fonts/AnonymousPro-BoldItalic.ttf.import": {
+      "size": 808,
+      "sha256": "3848f69b9e0e0b401a2e428408b69368d5e514dd3ab86bf3f54f986cad70fba3"
+    },
+    "addons/gut/fonts/AnonymousPro-Italic.ttf": {
+      "size": 98424,
+      "sha256": "c09b3b506b231b4e1a3b3b22e24420dbce85b7bebc74dc0f350caeb48f8b035e"
+    },
+    "addons/gut/fonts/AnonymousPro-Italic.ttf.import": {
+      "size": 798,
+      "sha256": "cd93c0adcf6189bd3b1af2960d42c84113b8d329076961e24a86fce254c09b31"
+    },
+    "addons/gut/fonts/AnonymousPro-Regular.ttf": {
+      "size": 112072,
+      "sha256": "4d5d383c044681a4d6552c3672c5b0c907eabc6ab0175565e0c81dac24fd7e26"
+    },
+    "addons/gut/fonts/AnonymousPro-Regular.ttf.import": {
+      "size": 802,
+      "sha256": "95f15ecd127d814156e3608e88fb4964ebe637cd6dded465d1f8543ece7961c6"
+    },
+    "addons/gut/fonts/CourierPrime-Bold.ttf": {
+      "size": 69768,
+      "sha256": "ff84d6ef4951db182c99c6b8a76c0bae0245c192994a032132b59f5c04392967"
+    },
+    "addons/gut/fonts/CourierPrime-Bold.ttf.import": {
+      "size": 793,
+      "sha256": "8af6bbccdd725d3eda13b2a8d765eef0fcc20003ed94d8dcc4329502792cbe89"
+    },
+    "addons/gut/fonts/CourierPrime-BoldItalic.ttf": {
+      "size": 77384,
+      "sha256": "32cbf2f3729bd78a84008878aeac9abdf85f3f84dd196d012879abdcda5bffcd"
+    },
+    "addons/gut/fonts/CourierPrime-BoldItalic.ttf.import": {
+      "size": 810,
+      "sha256": "23d9d4c12b35710742682f3ad6bd7f4f58524c31e07a1b5e8b9e29efbc2c3116"
+    },
+    "addons/gut/fonts/CourierPrime-Italic.ttf": {
+      "size": 76496,
+      "sha256": "2f4cc8daf20a7127e2b2a314fbb20279021208b9abb8c38e54fc9b19caac6783"
+    },
+    "addons/gut/fonts/CourierPrime-Italic.ttf.import": {
+      "size": 798,
+      "sha256": "c92e1afdc3e38122b250037d9c162205ebe53b5122a82e62c3106af83d5231cf"
+    },
+    "addons/gut/fonts/CourierPrime-Regular.ttf": {
+      "size": 68128,
+      "sha256": "16c3b24e173a21f23bdab9d50b5a49dc138e2b80789e010c7f29272b23e0634b"
+    },
+    "addons/gut/fonts/CourierPrime-Regular.ttf.import": {
+      "size": 802,
+      "sha256": "494f8c060035231543a5ffadf939acba1b9b1f34a9c958259bd970e7f6f00d20"
+    },
+    "addons/gut/fonts/LobsterTwo-Bold.ttf": {
+      "size": 222040,
+      "sha256": "cfe79870da707a188578dea1816f452420916281530817dc47ceda096e4cefba"
+    },
+    "addons/gut/fonts/LobsterTwo-Bold.ttf.import": {
+      "size": 787,
+      "sha256": "9b0b379294b9cb780bc01165e4ef1671836713b733491732755d34bfd3cc74b5"
+    },
+    "addons/gut/fonts/LobsterTwo-BoldItalic.ttf": {
+      "size": 216036,
+      "sha256": "97a658cde6909be3ed54c11fb337e10ed72201579d3b94ecff2ff9477b5a1605"
+    },
+    "addons/gut/fonts/LobsterTwo-BoldItalic.ttf.import": {
+      "size": 805,
+      "sha256": "69ec59f1d20802e3a9d853c25e75bb2084bc43b71759e8b2ab70ce44575cc9c8"
+    },
+    "addons/gut/fonts/LobsterTwo-Italic.ttf": {
+      "size": 229404,
+      "sha256": "5b4894780212918aaba1936a57f255c08da026c3bcc15d6343141030a29a2dc5"
+    },
+    "addons/gut/fonts/LobsterTwo-Italic.ttf.import": {
+      "size": 793,
+      "sha256": "280cddd903c6489f441d13c0af4bdd18cf9292b08f53006f3a61e9397ad5d436"
+    },
+    "addons/gut/fonts/LobsterTwo-Regular.ttf": {
+      "size": 234956,
+      "sha256": "66ae53dcaad43a7de57cd3a1aa3fbc4e1b51623a317be9dc1f7e603118a301cb"
+    },
+    "addons/gut/fonts/LobsterTwo-Regular.ttf.import": {
+      "size": 795,
+      "sha256": "3bbb7a249c0c6f90a4eaa4612d050ff7fe901c8d73b3997d7008a4636329bde9"
+    },
+    "addons/gut/fonts/OFL.txt": {
+      "size": 4426,
+      "sha256": "7284515a7e666096d0ba18e3273acc893723d258fbacc029da2a520da37facb4"
+    },
+    "addons/gut/get_editor_interface.gd": {
+      "size": 307,
+      "sha256": "ca6d98eabbfba7d325e04808836c2883f5dcb342af865c9586a53ae44c9996a0"
+    },
+    "addons/gut/get_editor_interface.gd.uid": {
+      "size": 19,
+      "sha256": "41baa7a0f5f109ead21c8d12507203eaba24564e25b404ccad137e8071194c9b"
+    },
+    "addons/gut/godot_singletons.gd": {
+      "size": 961,
+      "sha256": "29e16d7d85119efe5ee47c893670fc8baabd68dfcc7268ccea8f93ab428c5d32"
+    },
+    "addons/gut/godot_singletons.gd.uid": {
+      "size": 20,
+      "sha256": "b678dee7f80c34b79066e7518800feda4c489ee56d0759c510fa5151c2936871"
+    },
+    "addons/gut/gui/about.gd": {
+      "size": 3535,
+      "sha256": "8885f6e9b5cf0a40064eed302df685373d67f1e06d5fcf223c94eb00688052da"
+    },
+    "addons/gut/gui/about.gd.uid": {
+      "size": 19,
+      "sha256": "82a043930aaf9725aed8904332aae82372abe66b8fc7f8e51aa28013db0c5251"
+    },
+    "addons/gut/gui/about.tscn": {
+      "size": 2933,
+      "sha256": "b476a610e0356eabf9e1c3b613c870c76bea2d2ef36f87e2f13179bf4630fc4c"
+    },
+    "addons/gut/gui/arrow.png": {
+      "size": 122,
+      "sha256": "7f5a2f25d0cc68b8281bda24cdcd1d816e718d11fa0d050ede6cbad9033d17ed"
+    },
+    "addons/gut/gui/arrow.png.import": {
+      "size": 933,
+      "sha256": "7ebd2c78029dd7a8a12efc194585b9ecb6d4922699d2881cc4d662403484d7d5"
+    },
+    "addons/gut/gui/check_for_update.gd": {
+      "size": 3933,
+      "sha256": "c5c0b4e638ee753125a9e05c21b3d8c18afaa0a4c71ab12cbfe08eb8c866259c"
+    },
+    "addons/gut/gui/check_for_update.gd.uid": {
+      "size": 20,
+      "sha256": "ad048435de97d6d943152d848c4613cd298dea3afa8410b028665b715370a125"
+    },
+    "addons/gut/gui/check_for_update.tscn": {
+      "size": 1668,
+      "sha256": "39adf72604669a7d55f0a8e5457556c814625255fd81f2a167ae80ad7e43050d"
+    },
+    "addons/gut/gui/editor_globals.gd": {
+      "size": 2488,
+      "sha256": "bd63f9cacdcf1780cbb0bee45716c922e210ce7b18787703d71ac6c79faa56e6"
+    },
+    "addons/gut/gui/editor_globals.gd.uid": {
+      "size": 20,
+      "sha256": "cd0a4180287a7601800a9c7228bd2460bb7843c5ae3ac52bc9a18111d823994e"
+    },
+    "addons/gut/gui/EditorRadioButton.tres": {
+      "size": 529,
+      "sha256": "ba90248a0ad0f1d5480e29155a96b3c472c845dac65690e2d653b9c50068e2b5"
+    },
+    "addons/gut/gui/gut_config_gui.gd": {
+      "size": 10796,
+      "sha256": "c5bd34d3313710eadf80f52c179b195cd6169e4962590fe5f4e52a663485526c"
+    },
+    "addons/gut/gui/gut_config_gui.gd.uid": {
+      "size": 20,
+      "sha256": "96be87136294053ba2c04c98748ca115d51e589ec96eac38531310d27a4fb48f"
+    },
+    "addons/gut/gui/gut_dock.gd": {
+      "size": 675,
+      "sha256": "01cb49b0dd1661f511f3766383e6038510e27d8ce3a7ef873a4be2027e93d3d5"
+    },
+    "addons/gut/gui/gut_dock.gd.uid": {
+      "size": 20,
+      "sha256": "d38124b62244bcc32d24251ce9de1e5fbb011582c220d405708753e7000ef154"
+    },
+    "addons/gut/gui/gut_gui.gd": {
+      "size": 5954,
+      "sha256": "40ccc7521c6617e7f55516f07c02f5952fb3be6312ff5fc21960951a1f7bac35"
+    },
+    "addons/gut/gui/gut_gui.gd.uid": {
+      "size": 20,
+      "sha256": "851c30dbe29bedd33dc1e758819fcdb99392d08066de72c2f5ade577c8cdb010"
+    },
+    "addons/gut/gui/gut_logo.gd": {
+      "size": 6105,
+      "sha256": "eeef3ccb00de5b980ee426abec8613b6353fdbcb5ea08574a72519c653bf20f7"
+    },
+    "addons/gut/gui/gut_logo.gd.uid": {
+      "size": 20,
+      "sha256": "cf13c0b4b17c0e5b6b7c75be04a141d26866f66b7c63268b2777b7538377ca78"
+    },
+    "addons/gut/gui/gut_user_preferences.gd": {
+      "size": 2327,
+      "sha256": "8291644954996ccc0b93e4c70e514efc3d0f877bd3c024cc4488fb3efade6d03"
+    },
+    "addons/gut/gui/gut_user_preferences.gd.uid": {
+      "size": 20,
+      "sha256": "d1b0ee367b2e2f70a887f2cb86bce86d29d84e74f9ef87ea12d2f711b441461e"
+    },
+    "addons/gut/gui/GutBottomPanel.gd": {
+      "size": 15670,
+      "sha256": "e15b60be48b4cc5e41611fc4176f7bf0f7ebd307e4a088ba035fc2a8a2a11afd"
+    },
+    "addons/gut/gui/GutBottomPanel.gd.uid": {
+      "size": 20,
+      "sha256": "6bc413c128d97cbcdf0c1367437b2fe8768b269cb0c9a2d3c7d03f0fa89bf32f"
+    },
+    "addons/gut/gui/GutBottomPanel.tscn": {
+      "size": 12377,
+      "sha256": "89d152263e49c4e7f4dd9e135030a54868782be70b6dabf1046c274b6a92e882"
+    },
+    "addons/gut/gui/GutControl.gd": {
+      "size": 8935,
+      "sha256": "3ade9103b6abcc1f4ca32119b41ad9354396c41e59a0496189cd0ef4bf2423cd"
+    },
+    "addons/gut/gui/GutControl.gd.uid": {
+      "size": 20,
+      "sha256": "9fd41de36c1fe514867ef372fdf020afe62685b241dc8a41e8f626a16aaea9fc"
+    },
+    "addons/gut/gui/GutControl.tscn": {
+      "size": 1777,
+      "sha256": "67b57877af5dc947db7ded83eff28e68a183416b9948f5450e5b796784000577"
+    },
+    "addons/gut/gui/GutLogo.tscn": {
+      "size": 1269,
+      "sha256": "72c7f2a3dc844f88a3434584fc552051ac6ceeb66ca537c762a0e62ff19ba8e5"
+    },
+    "addons/gut/gui/GutRunner.gd": {
+      "size": 7705,
+      "sha256": "ad9c323f369eced285ddd37f6cc91fd34cdf737bd1f524ed53a524acb641de60"
+    },
+    "addons/gut/gui/GutRunner.gd.uid": {
+      "size": 19,
+      "sha256": "51161e8d7ab18b2152b182ac46c0961fc4ddcd17d30605d9de70905631aef49a"
+    },
+    "addons/gut/gui/GutRunner.tscn": {
+      "size": 477,
+      "sha256": "0aaab3a640f9562b9b023b4b53b5024443e56431d417a579a8670b3572d551a5"
+    },
+    "addons/gut/gui/GutSceneTheme.tres": {
+      "size": 293,
+      "sha256": "c33d1a4adb3010843b8ab34c4f012b929ec3634554b3de0577a5da6586922fde"
+    },
+    "addons/gut/gui/MinGui.tscn": {
+      "size": 5218,
+      "sha256": "843ec13ce97732bdbabebffcf715a75fe5bf5852bfa0d88f7f24b743c77225d1"
+    },
+    "addons/gut/gui/NormalGui.tscn": {
+      "size": 7392,
+      "sha256": "904556549580ecc416637dcf154030f9746779acb47fb56a0a9add7fc1e3125b"
+    },
+    "addons/gut/gui/option_maker.gd": {
+      "size": 3038,
+      "sha256": "71f3eb33bfa7f980d4383788f993250f9cba3329f032ec491e45047d89245f6e"
+    },
+    "addons/gut/gui/option_maker.gd.uid": {
+      "size": 20,
+      "sha256": "fc09be7864bfe9ee2d30308255d592be32c6244c1a6fbd6767b39c19b8ed577a"
+    },
+    "addons/gut/gui/OutputText.gd": {
+      "size": 9120,
+      "sha256": "a42df92c7b8c763faee773ef7c118f88993d953f6842ee2d9a56b67f9d4b04b6"
+    },
+    "addons/gut/gui/OutputText.gd.uid": {
+      "size": 20,
+      "sha256": "dd4114ffbffbaef1ab74a00780ffa8362a83c55a7fc1f06d3400e76c548f6340"
+    },
+    "addons/gut/gui/OutputText.tscn": {
+      "size": 4428,
+      "sha256": "7d7cd8910f3dcecda91cf0da0c75f68bad243fad3e710be955be6a5282f46be3"
+    },
+    "addons/gut/gui/panel_controls.gd": {
+      "size": 12358,
+      "sha256": "b3061a3f3cb6f815fde9b96f3eae9cacc3a68530c78637f645475319323be12b"
+    },
+    "addons/gut/gui/panel_controls.gd.uid": {
+      "size": 20,
+      "sha256": "00c022ed27473d1d4aa12266ebdd8c91630b198d10d0adab0535f8ad212f3e73"
+    },
+    "addons/gut/gui/play.png": {
+      "size": 143,
+      "sha256": "d4280462a7940ebaf184e2b92bd01a69cf09ae1c97b175ac92e1410d16ecf278"
+    },
+    "addons/gut/gui/play.png.import": {
+      "size": 931,
+      "sha256": "de172fceaae18e4ce83179d2fba5691e1a77384590d8b2da85f6b92f7a48b174"
+    },
+    "addons/gut/gui/ResizeHandle.gd": {
+      "size": 2934,
+      "sha256": "1d52db02cb28723a344c07805ec9f3839115d583f73caa0a27001aa774864fc6"
+    },
+    "addons/gut/gui/ResizeHandle.gd.uid": {
+      "size": 20,
+      "sha256": "72f8a92d89fc9df353466e37a137beeec4a1be6b5ce4cdf9f750de195fda163a"
+    },
+    "addons/gut/gui/ResizeHandle.tscn": {
+      "size": 313,
+      "sha256": "c2ac6ba3f36ed58e5997c7fe6cda91e5a109754fd7a6e7647bf6cb0d79849461"
+    },
+    "addons/gut/gui/ResultsTree.gd": {
+      "size": 9106,
+      "sha256": "af9f53564559e9670f3f0970004006c6069c96705fc5abe13fe60f5ad7e23ea4"
+    },
+    "addons/gut/gui/ResultsTree.gd.uid": {
+      "size": 20,
+      "sha256": "6a73a72827b07522ebd49885f4eeae37c061b2493e606567c887d6849c23aae8"
+    },
+    "addons/gut/gui/ResultsTree.tscn": {
+      "size": 897,
+      "sha256": "da355f06080f47ec3fa37899ab5e1a0f02730d414367e2d62f6e2e9f77771d65"
+    },
+    "addons/gut/gui/run_from_editor.gd": {
+      "size": 672,
+      "sha256": "1caa12168151895a503d48ebe73aa8ebb052a63fe4ce3aa5deaefab6ee20cf09"
+    },
+    "addons/gut/gui/run_from_editor.gd.uid": {
+      "size": 20,
+      "sha256": "e4c8dec2efc0c7e3aa97fc9d04bc4de53352083c9e6234f431bbc89387163a3c"
+    },
+    "addons/gut/gui/run_from_editor.tscn": {
+      "size": 250,
+      "sha256": "687beb18780c67992639506baddd070be0b4c8ea799e6cbb563c4b835a7bca93"
+    },
+    "addons/gut/gui/RunAtCursor.gd": {
+      "size": 4445,
+      "sha256": "2fd60fe28bb690cd630a227dc6d3bb502349fafdd0e53f777f0df1139729215e"
+    },
+    "addons/gut/gui/RunAtCursor.gd.uid": {
+      "size": 20,
+      "sha256": "8d49d15c1e5c8042153d0d36d22760ecf58dbd8474b456ffef0f174c4f754eaa"
+    },
+    "addons/gut/gui/RunAtCursor.tscn": {
+      "size": 1884,
+      "sha256": "cbd85f372607bb613696700dd0733e0e6ad7eadb6f92fc1d01028d3b4ee3e488"
+    },
+    "addons/gut/gui/RunExternally.gd": {
+      "size": 4982,
+      "sha256": "4ea9a5f9517b117318d5eb91bc2e1609b041972f8217ec1eaaac625a80fb53fe"
+    },
+    "addons/gut/gui/RunExternally.gd.uid": {
+      "size": 20,
+      "sha256": "cd2993942c307d207dbfb84d8614546c366c4c0db99cfeb9141377f78667c579"
+    },
+    "addons/gut/gui/RunExternally.tscn": {
+      "size": 1880,
+      "sha256": "be39b1c989143118ae6542e5da650a5fb37fd7c067366f1165b10bc64b0825aa"
+    },
+    "addons/gut/gui/RunResults.gd": {
+      "size": 6068,
+      "sha256": "c85c5f67735c01876f31c12b96b7cb63c13cdff23bff3b49a465b3f087d7a764"
+    },
+    "addons/gut/gui/RunResults.gd.uid": {
+      "size": 20,
+      "sha256": "02db26990606305f985108c44825083980c502f79dfd389de2193c84d2094a4d"
+    },
+    "addons/gut/gui/RunResults.tscn": {
+      "size": 3271,
+      "sha256": "c1ef77d66c3924cd225bc333f1456d6a537f75336e40aecbbae59c6032623c7f"
+    },
+    "addons/gut/gui/Settings.tscn": {
+      "size": 184,
+      "sha256": "06805c2746ba01c8f1ed37c1aff2ece1769d3e6417bc9ad6f9546b30bc55309f"
+    },
+    "addons/gut/gui/ShellOutOptions.gd": {
+      "size": 10577,
+      "sha256": "404a05f70f2f0dd671e4cfcc570a226bf91fca656e40dcf346596b48f37ff3b4"
+    },
+    "addons/gut/gui/ShellOutOptions.gd.uid": {
+      "size": 20,
+      "sha256": "bcc9d8e20836465e5f72010f31c52fbf6a1f4aaaf39718439e1fe8f3255d9bf2"
+    },
+    "addons/gut/gui/ShellOutOptions.tscn": {
+      "size": 1020,
+      "sha256": "40274257e7fb91897fd9fc473e169cc9080c0442677f9eee97bc90377bb30567"
+    },
+    "addons/gut/gui/ShortcutButton.gd": {
+      "size": 3310,
+      "sha256": "15b485987d399bc3573fde63a24852cd22928ec9b94d909a0f73fb190ced9dea"
+    },
+    "addons/gut/gui/ShortcutButton.gd.uid": {
+      "size": 19,
+      "sha256": "a35af50bc7ee3c957bf3ccbc5f13db520f8ff0b5086e5b4ebe83aa1cae2d96b1"
+    },
+    "addons/gut/gui/ShortcutButton.tscn": {
+      "size": 1681,
+      "sha256": "5f6073b4bf9ebefb4cf80349c38dc4d28adf9f2c29d2514ca8c7e3f4763b406e"
+    },
+    "addons/gut/gui/ShortcutDialog.gd": {
+      "size": 3878,
+      "sha256": "e786e0e95697bbde066babf8dec4e276c7ebe53bf5c201af872926c773a15d62"
+    },
+    "addons/gut/gui/ShortcutDialog.gd.uid": {
+      "size": 20,
+      "sha256": "c919556aade6ed4192151c2a42e48be357e899d4d399120de7f60764f369d17f"
+    },
+    "addons/gut/gui/ShortcutDialog.tscn": {
+      "size": 7340,
+      "sha256": "7e3052c2c61c40ca945277c0c83007e3634c2229ddebf51034a479ad7243609a"
+    },
+    "addons/gut/gui/update_required.gd": {
+      "size": 515,
+      "sha256": "66a253992001444ad88725e8a28fe2ee68ea3b81ad8ed72fad229569ea157700"
+    },
+    "addons/gut/gui/update_required.gd.uid": {
+      "size": 20,
+      "sha256": "b7090bf54952bdf0e7207cfa544528286f8942fc32c47006a26b6b16fb310a98"
+    },
+    "addons/gut/gui/update_required.tscn": {
+      "size": 659,
+      "sha256": "12d91a9af19d4c9c1ca43a362a5556d93c7efa93760c38afe5a0c683c917d3f8"
+    },
+    "addons/gut/gut.gd": {
+      "size": 44501,
+      "sha256": "6207e0f51090be6e5bd1d22ebf14bc38960f507f88908d315404d5f46ec7b3ca"
+    },
+    "addons/gut/gut.gd.uid": {
+      "size": 20,
+      "sha256": "0a293e0f6d71cc1a72bccdd4394e019309170b536d1eb9cdcb1591f12edfda53"
+    },
+    "addons/gut/gut_cmdln.gd": {
+      "size": 2594,
+      "sha256": "53a29a8c7d635144ab70b7c3ae94d48802fbc073897d91b1fc4cab253bbdd1c5"
+    },
+    "addons/gut/gut_cmdln.gd.uid": {
+      "size": 20,
+      "sha256": "c884de5405b8befa1c06c672c874ecf4e08278d1d341b66a32212d113ff6ee1c"
+    },
+    "addons/gut/gut_config.gd": {
+      "size": 7368,
+      "sha256": "7243b1a77d7ecad72f6c9b5679bd188843c64ee2dbd9c70ffea870d917c597c4"
+    },
+    "addons/gut/gut_config.gd.uid": {
+      "size": 20,
+      "sha256": "6ff0f522df7567293c8eb54efe3cb3fdcb12eaa149ce25dc30acdd1e4fbbf9b9"
+    },
+    "addons/gut/gut_constants.gd": {
+      "size": 4407,
+      "sha256": "31f138ee591a8e7e8581d2311aec89de974467e30972b475f57fc4e6ff24346d"
+    },
+    "addons/gut/gut_constants.gd.uid": {
+      "size": 20,
+      "sha256": "c34e05075cbaa5ba947e5d38ae74a14d30b4a8963056a7ca252c2ee82b09284c"
+    },
+    "addons/gut/gut_fonts.gd": {
+      "size": 2950,
+      "sha256": "aba4bc97628ec2d36e537daf113e85d5a23bd39808a34bdd99aae3eecfa18763"
+    },
+    "addons/gut/gut_fonts.gd.uid": {
+      "size": 20,
+      "sha256": "9484153926f8cd625ec7508d4f78095da4597f8a6a98488adb99d7047119cf63"
+    },
+    "addons/gut/gut_loader.gd": {
+      "size": 3622,
+      "sha256": "3c72b2e98a5e94e30704c49ccb5ef4b767b9dd277d97123337e9a3c3d3121bf6"
+    },
+    "addons/gut/gut_loader.gd.uid": {
+      "size": 19,
+      "sha256": "d3332e5b03cabfc9a7a41e6ee491369093d77d72890b2a480019ca9f00543682"
+    },
+    "addons/gut/gut_loader_the_scene.tscn": {
+      "size": 251,
+      "sha256": "7fed5025cac6da15eb55613ec7310c41425740a30a75a2b161b7c31ac5690c3f"
+    },
+    "addons/gut/gut_menu.gd": {
+      "size": 2884,
+      "sha256": "a3ff5b9894d5cef8e5ae0af653ff2adc60a4d13f43609f88e21890847c957f67"
+    },
+    "addons/gut/gut_menu.gd.uid": {
+      "size": 20,
+      "sha256": "7fb82a804a4cbc97060aa1e893ace791a8427440eee59de3c0447c2927d52233"
+    },
+    "addons/gut/gut_plugin.gd": {
+      "size": 4771,
+      "sha256": "b61b14356376eb25fa9ee24f799e3a4ccec76300a205521fe75cca2078c6b76a"
+    },
+    "addons/gut/gut_plugin.gd.uid": {
+      "size": 19,
+      "sha256": "3d4e9bdbcc2bd4429807044bf1bce9b08c15f707e8d35631b1116d07ad9f690e"
+    },
+    "addons/gut/gut_to_move.gd": {
+      "size": 3512,
+      "sha256": "43c0738b97ca336c5507784b0fcdb200db005690d3f5cb70829568540793fcc7"
+    },
+    "addons/gut/gut_to_move.gd.uid": {
+      "size": 20,
+      "sha256": "dd000a4d1db0dace2e035693a22ea89d90b33a50e68c0871742e25ac38e350ca"
+    },
+    "addons/gut/gut_tracked_error.gd": {
+      "size": 3372,
+      "sha256": "7160ba6aee185a91299abf8ca859b22e6af8974e27b7bf588029bf371d64bada"
+    },
+    "addons/gut/gut_tracked_error.gd.uid": {
+      "size": 20,
+      "sha256": "3096f521ac664a2cf1de152133fdde9ace496de47598b8ddf4c9f92d90f244b7"
+    },
+    "addons/gut/gut_vscode_debugger.gd": {
+      "size": 2059,
+      "sha256": "0c8ef4165d0913b36c133dccf2b822b0224ee2884cb9e9aaf9ed336b32066801"
+    },
+    "addons/gut/gut_vscode_debugger.gd.uid": {
+      "size": 19,
+      "sha256": "9f1a9b2be4d8450530423320b2320e89489296222f566cf68578c7fea61f1d71"
+    },
+    "addons/gut/GutScene.gd": {
+      "size": 3570,
+      "sha256": "13f9a26bb6048c7d8cd80112d03e0a4e2705896f648a38973efe603299320b3a"
+    },
+    "addons/gut/GutScene.gd.uid": {
+      "size": 20,
+      "sha256": "f2d3027e0180f1b2005698a80a63e874cc2ceb33a999f032fadcf4c36253ea8a"
+    },
+    "addons/gut/GutScene.tscn": {
+      "size": 673,
+      "sha256": "dc2c55a94beaea35739236678ef69379bc0266877ef10a22fb2dfb9d785c5705"
+    },
+    "addons/gut/hook_script.gd": {
+      "size": 2137,
+      "sha256": "dbaf25e0e4203b789f922772c04365b1887edfe5c535764369f7d3408dd9a310"
+    },
+    "addons/gut/hook_script.gd.uid": {
+      "size": 19,
+      "sha256": "892f5e366a90f27199d387a68828d2cccfb7f8a8b48573693185ac4fe4769907"
+    },
+    "addons/gut/icon.png": {
+      "size": 129,
+      "sha256": "17186e5c117662f093554ade93529a8f2927750362004e133acf3ded0afba45d"
+    },
+    "addons/gut/icon.png.import": {
+      "size": 927,
+      "sha256": "124533b31cca0c3367180d7b039f12c1d079c797dc4b76ba1543cd738efeb8fb"
+    },
+    "addons/gut/images/eyey.png": {
+      "size": 3721,
+      "sha256": "a129c7c3aa05794538b85a8ae12bee0c49513ebb31b8a8f3c17e5a2888b95da4"
+    },
+    "addons/gut/images/eyey.png.import": {
+      "size": 934,
+      "sha256": "afcca39767bf883cf6976b9b2fa2a6a8c3ad509b882457e3bac7de72a09ce062"
+    },
+    "addons/gut/images/Folder.svg": {
+      "size": 227,
+      "sha256": "f771d0791459be2befbfb389d79c0826f31d294ad8c8a1ad2234fd4b49cc2ba1"
+    },
+    "addons/gut/images/Folder.svg.import": {
+      "size": 1037,
+      "sha256": "f8d92326b470fd9f508031d62f0cd969c1b0a46748a7abddf1f9183a0b89a616"
+    },
+    "addons/gut/images/green.png": {
+      "size": 213,
+      "sha256": "9137132eda912531252c215d698a604c401f2e59f8b29005117d72fef625ed75"
+    },
+    "addons/gut/images/green.png.import": {
+      "size": 937,
+      "sha256": "26df36470a4e2131fd68e7f162715ed63ac95e833e0d931da3ed1b373ddb548a"
+    },
+    "addons/gut/images/GutIconV2_base.png": {
+      "size": 135150,
+      "sha256": "4e9f0e37fb7cc5854622c7dacb7e801e05bf19aca76fdfff8c6b36a4a4ea320a"
+    },
+    "addons/gut/images/GutIconV2_base.png.import": {
+      "size": 964,
+      "sha256": "1fdd99386273e17df322212ee70c7f8e9645bcae6dac0cec4ab91d3f4bebaed1"
+    },
+    "addons/gut/images/GutIconV2_no_shine.png": {
+      "size": 48913,
+      "sha256": "5c18b5fec79f125206545b71441d58b2e66f1f4c9d9b54535f3fcc47eff8b381"
+    },
+    "addons/gut/images/GutIconV2_no_shine.png.import": {
+      "size": 976,
+      "sha256": "6adfc9dd620f3458fd1ccaee80950d96d21de241008213b33e94dfc107c414cd"
+    },
+    "addons/gut/images/HSplitContainer.svg": {
+      "size": 1231,
+      "sha256": "058efa4532cd866c1d559e5eadd6527ca181bc7c480043d51d25197b7e166184"
+    },
+    "addons/gut/images/HSplitContainer.svg.import": {
+      "size": 1090,
+      "sha256": "924b327f8a14ab48d651a5a8b63b574383e8ebec45100e0f4b5375ea30c150a3"
+    },
+    "addons/gut/images/red.png": {
+      "size": 213,
+      "sha256": "e85d15987192029471051afc3b5de797629b95a5e02024fc5d14d81fdaf599bd"
+    },
+    "addons/gut/images/red.png.import": {
+      "size": 931,
+      "sha256": "99a1eec679d2189ce2aaf3cd1aec2292ffe8cfeefebaf83c331b27144fd99301"
+    },
+    "addons/gut/images/Script.svg": {
+      "size": 606,
+      "sha256": "961f01edacb3e31e02be6adc4168d309344a67ea24f795a42f8a029df450c03d"
+    },
+    "addons/gut/images/Script.svg.import": {
+      "size": 1037,
+      "sha256": "09ede1f88b67652811cc4fcf1cca72838f86c08fd99fa26dabfe09aaef67d68f"
+    },
+    "addons/gut/images/VSplitContainer.svg": {
+      "size": 1225,
+      "sha256": "898e219cf1045a2eda4fafe4108a5cd5ae159379a40d4063269a9f46269d7ee8"
+    },
+    "addons/gut/images/VSplitContainer.svg.import": {
+      "size": 1091,
+      "sha256": "ba8dc2743b4ae39c0a4b9720352363d3d1d43e9216516b2c364d34f627c79e13"
+    },
+    "addons/gut/images/yellow.png": {
+      "size": 213,
+      "sha256": "d3e42a49cde1baf9dd2647d62ca58399efeb94c2eec39b2b62450021532c08c3"
+    },
+    "addons/gut/images/yellow.png.import": {
+      "size": 939,
+      "sha256": "85820eb6791be2de714df8f2596b7a42936dc3f6f544dfa9df0820791d86c3db"
+    },
+    "addons/gut/inner_class_registry.gd": {
+      "size": 1807,
+      "sha256": "7c476ee69970529176b7c259e139d0f01ef067a71ea2229c244efdc0a9ea87e5"
+    },
+    "addons/gut/inner_class_registry.gd.uid": {
+      "size": 19,
+      "sha256": "a3924208acbe831403471419b48b78aab25036ad23dd85c6474607ec8fcb43ee"
+    },
+    "addons/gut/input_factory.gd": {
+      "size": 5995,
+      "sha256": "5f099285fd7f08ca4fe262a5d943bbdcf77a829033f1c43e541eb20834e25d37"
+    },
+    "addons/gut/input_factory.gd.uid": {
+      "size": 20,
+      "sha256": "3553e605c74cc0e049396497589b265a40e33013f32dc0a979e082fb29e03a89"
+    },
+    "addons/gut/input_sender.gd": {
+      "size": 20388,
+      "sha256": "97b8a8ade87c949e8ebea3c1a305eacd66d9fcee93e815e3f2bc5c990c0d7b53"
+    },
+    "addons/gut/input_sender.gd.uid": {
+      "size": 20,
+      "sha256": "c98fa89f2e75185186414dda4b74bc189db7605c0f18f96c3f1303c0ec5ac068"
+    },
+    "addons/gut/junit_xml_export.gd": {
+      "size": 3724,
+      "sha256": "e4f5d3c86dbd96e311bf3a0eaea3d6bbe9c8840f954f6e14e94b9a87e4561cb3"
+    },
+    "addons/gut/junit_xml_export.gd.uid": {
+      "size": 19,
+      "sha256": "75cdd368a735f5ba8be2d8f9d61051c89bb1cd9aa1467a2e1f2ad4b9ce4fadcc"
+    },
+    "addons/gut/lazy_loader.gd": {
+      "size": 1014,
+      "sha256": "d92d9fd6852a534edf60fa640f924f1bf4cc4d8e5154505c6a473b3430d07259"
+    },
+    "addons/gut/lazy_loader.gd.uid": {
+      "size": 19,
+      "sha256": "9738c728ba3ebd6e3f572d5c470c8e5e74a7d25dca7ce2baf4ba56e849a014dd"
+    },
+    "addons/gut/LICENSE.md": {
+      "size": 1107,
+      "sha256": "872fea6e72319f72e4ec0aa10bd7ec535ed3124bf2718bd8e0140e9adafef917"
+    },
+    "addons/gut/logger.gd": {
+      "size": 9980,
+      "sha256": "fcc8fe13de64ac1ebbc990e43068622320320524a61af71411f87d18a8ec3aa8"
+    },
+    "addons/gut/logger.gd.uid": {
+      "size": 20,
+      "sha256": "552ce28be2e902340cea07ad71355c72cbfcde43679a2ac104c05109ef482b53"
+    },
+    "addons/gut/menu_manager.gd.uid": {
+      "size": 20,
+      "sha256": "4a91e83ff2aef02e5e29c55cc2fecfbdc859736bfc9a4801db7125c664a3556b"
+    },
+    "addons/gut/method_maker.gd": {
+      "size": 4883,
+      "sha256": "6d14680a015537e2a5c743fd367e91873f97f64adc3fd1b834ea75a9980db0f7"
+    },
+    "addons/gut/method_maker.gd.uid": {
+      "size": 20,
+      "sha256": "c63a531bcf1de7eb8b9c0209b1ed8e94f466aabdda571627f0a6b98c05b47cb6"
+    },
+    "addons/gut/one_to_many.gd": {
+      "size": 1284,
+      "sha256": "cc7bcb590bfd28dcec80b0697cfcad38791cc377dab70f4cd03425c1f138d942"
+    },
+    "addons/gut/one_to_many.gd.uid": {
+      "size": 20,
+      "sha256": "39b5130a01fa76c480178beacde1e79ce49bf34947d1cb634b04030f54979a4f"
+    },
+    "addons/gut/orphan_counter.gd": {
+      "size": 6778,
+      "sha256": "a8674d872080ef1c016fdb3f7a49bad649b3c0e4707b834a86b0f4ed9f3ccb4e"
+    },
+    "addons/gut/orphan_counter.gd.uid": {
+      "size": 20,
+      "sha256": "52f40ccfa10f174c984db3ca18db39be52ee34640d908eef1c899e7129fa4de8"
+    },
+    "addons/gut/parameter_factory.gd": {
+      "size": 3597,
+      "sha256": "a72ad8e0600fe76ef739011d4f9c8fed1f6e0d6525b25a5b50d96077cac4a2ea"
+    },
+    "addons/gut/parameter_factory.gd.uid": {
+      "size": 20,
+      "sha256": "5c5f1c7e1d87a61b1c03edaf5d7d4918f7be4748627d38831003c3857fdcd12a"
+    },
+    "addons/gut/parameter_handler.gd": {
+      "size": 685,
+      "sha256": "377a85a70bba6ba604966bd23297a1315e6489c0176e057dbf75abd39540a8ff"
+    },
+    "addons/gut/parameter_handler.gd.uid": {
+      "size": 20,
+      "sha256": "3ba42ac27244a37f40ee25e3b8812e77fc9117e6bdc7fafe98959d22b800087f"
+    },
+    "addons/gut/plugin.cfg": {
+      "size": 125,
+      "sha256": "be0298bc96f251cfed86cfc919fddf179b9cca023eef6aa688f34e155378d6f9"
+    },
+    "addons/gut/printers.gd": {
+      "size": 4961,
+      "sha256": "b0641f1ca547674a5638e18fa933b0c439e80481a43916dfd2d0df809add97ec"
+    },
+    "addons/gut/printers.gd.uid": {
+      "size": 19,
+      "sha256": "5b8ad1d7af5b449f709f53e400b408816b7fd58dae1a90983f3d77c465fb7c7f"
+    },
+    "addons/gut/result_exporter.gd": {
+      "size": 3286,
+      "sha256": "09c0185bbdf9f214f83520cab2da4d6c67cd649adbf599592a198b1561f57595"
+    },
+    "addons/gut/result_exporter.gd.uid": {
+      "size": 20,
+      "sha256": "e57e269d65edb2e7f4922a84e221617324c9d61cae5659ce2eec0941175161b7"
+    },
+    "addons/gut/script_parser.gd": {
+      "size": 8168,
+      "sha256": "ef749a57a5f4d00e2d37f034acc0d39d7627d3afb20eb7805a29c8d170c12fc5"
+    },
+    "addons/gut/script_parser.gd.uid": {
+      "size": 20,
+      "sha256": "9ad78372b05dc0f7e2d061a8dda4825edecbf44c2940615654c78df303eda667"
+    },
+    "addons/gut/signal_watcher.gd": {
+      "size": 7678,
+      "sha256": "c71dd96090b8064a5b098c8386fbff47c4cf0c2f569ec14277378bfddecbe436"
+    },
+    "addons/gut/signal_watcher.gd.uid": {
+      "size": 19,
+      "sha256": "b1118b2052cb2bd4adda8617294a8e6915266c4d6d4e17b43e83d6cddd7c4a9c"
+    },
+    "addons/gut/singleton_parser.gd": {
+      "size": 2594,
+      "sha256": "ecb9e4789c0007cdc40b42112d3acba6a2e25a02fed77f07f415c52e53355b39"
+    },
+    "addons/gut/singleton_parser.gd.uid": {
+      "size": 20,
+      "sha256": "6905af2531baf2831e0425a25e98a1303577e2da8ec7ec8960f683a2e0667dbd"
+    },
+    "addons/gut/source_code_pro.fnt.import": {
+      "size": 382,
+      "sha256": "de85f9122dc4eed4951e04609094a10835a3ea1366deca778e86b6a5df6cdb6a"
+    },
+    "addons/gut/spy.gd": {
+      "size": 2782,
+      "sha256": "44a969f161a2ba056f04fb6fc958b549800f72ba592665748208bd3173ed899d"
+    },
+    "addons/gut/spy.gd.uid": {
+      "size": 20,
+      "sha256": "209146b16ea34990852feeb83bad57267d58001a09ec6bbc2407f2469ff90fc1"
+    },
+    "addons/gut/strutils.gd": {
+      "size": 6248,
+      "sha256": "87001c083eee719c532bdddbfa35a1240124347f323d33342b76ae7c0bc8096e"
+    },
+    "addons/gut/strutils.gd.uid": {
+      "size": 20,
+      "sha256": "9285f042855144ad0dea1893d209f6e06151be56d85559898d8473b1bf281f8d"
+    },
+    "addons/gut/stub_params.gd": {
+      "size": 6354,
+      "sha256": "cdd75c6e444393bbb9c3d16a191bbfe9f4dc08fa74022ba32965985ce3d3e6fe"
+    },
+    "addons/gut/stub_params.gd.uid": {
+      "size": 20,
+      "sha256": "1fe019cea2763552bf62ce7d71bfb47cdfd99cbeff863df6ab0a59d7d7bc3237"
+    },
+    "addons/gut/stubber.gd": {
+      "size": 6306,
+      "sha256": "43a09c07e58c8c9d9ab63407465cdf51a23533e00616467b49c249bdb74453ce"
+    },
+    "addons/gut/stubber.gd.uid": {
+      "size": 20,
+      "sha256": "7b7b9acaac29d58d4b434d4313a6fc6056a4defff4b02e080545ed31f508846e"
+    },
+    "addons/gut/stubs.gd": {
+      "size": 2658,
+      "sha256": "ced5a44a0bc63a7a60690cee738616dd7de10113080f12a858540b53d2c019d7"
+    },
+    "addons/gut/stubs.gd.uid": {
+      "size": 20,
+      "sha256": "aa8d56a1f0d3631a42f5232a5e2d04108ca732a61a33602a733c4477b0ddbbc0"
+    },
+    "addons/gut/summary.gd": {
+      "size": 6329,
+      "sha256": "d7fd00643d090186643ef3515c7b3d4089e5e256130f4fa2fdbfdc46d7647bc4"
+    },
+    "addons/gut/summary.gd.uid": {
+      "size": 20,
+      "sha256": "7a612201b08daec8c842ab32df4fee43ddf8751ab1dbf94d3466db8670cdb483"
+    },
+    "addons/gut/test.gd": {
+      "size": 104355,
+      "sha256": "fd3f7560846588963f1be11313d4a9f755eb0f35078cca280480fa305df86a1c"
+    },
+    "addons/gut/test.gd.uid": {
+      "size": 20,
+      "sha256": "fec24b306e4e6c9726de16f6194b2a473eb11e2225b0d50f1ce02a5255d6f08a"
+    },
+    "addons/gut/test_collector.gd": {
+      "size": 6766,
+      "sha256": "7ab5513b8e76abaf63dc14fabd8adf26a23ee174b659f0a6129fde62d42a31ce"
+    },
+    "addons/gut/test_collector.gd.uid": {
+      "size": 20,
+      "sha256": "87ec3aba36c7dd681a5796d9e870dab01e4213e040fbe4fd99d94b58b84c3ea0"
+    },
+    "addons/gut/thing_counter.gd": {
+      "size": 875,
+      "sha256": "2c882f687b9380e9fdfe542b14d04c3d67181b62d092e9dae284eb1374027907"
+    },
+    "addons/gut/thing_counter.gd.uid": {
+      "size": 19,
+      "sha256": "3605ae77071b7222ff5cbc4e165cfdb5388e4ae4af0a5381d8cf327e0f53c574"
+    },
+    "addons/gut/update_detector.gd": {
+      "size": 11149,
+      "sha256": "ed41a788f86917ba571ec29462a398b4e8d8964c906f7104cbb5e56a675c9ce5"
+    },
+    "addons/gut/update_detector.gd.uid": {
+      "size": 19,
+      "sha256": "2ffb781817f22846885c145a9c67799594115f17c5649a49339aed9f1d744fd4"
+    },
+    "addons/gut/UserFileViewer.gd": {
+      "size": 1090,
+      "sha256": "9ac084952d8e45f29bfff77d485bf1ed03a95d324923f52314263968ee508047"
+    },
+    "addons/gut/UserFileViewer.gd.uid": {
+      "size": 19,
+      "sha256": "13fc41321d3aae49b60fbffa9a0fe9c9a830fc84e7b26dfba472820254f69b35"
+    },
+    "addons/gut/UserFileViewer.tscn": {
+      "size": 3433,
+      "sha256": "d91fbda7e4e202e0c7c5a27bd15178e7e4ff383e79e3b1f57df48acac2e38a5e"
+    },
+    "addons/gut/utils.gd": {
+      "size": 23960,
+      "sha256": "5d48a7b30b309cc571e429476a6ee1110ed5993d3754b0473bd2205bd699e522"
+    },
+    "addons/gut/utils.gd.uid": {
+      "size": 20,
+      "sha256": "0410f391a67f48057671fcd22b86705220ea887050bb6580dbd6540467887507"
+    },
+    "addons/gut/version_conversion.gd": {
+      "size": 3553,
+      "sha256": "5c1e51b7d153921c58d1e07782336b476b9727371cdf57bd1f002c51662d2822"
+    },
+    "addons/gut/version_conversion.gd.uid": {
+      "size": 20,
+      "sha256": "51930a9fee4cf65f1fd25d5438d37fd6c5f9d4ae51888980dbacbd361be7a111"
+    },
+    "addons/gut/version_numbers.gd": {
+      "size": 3563,
+      "sha256": "d04ef8751905e504efee47ea2662709b31a07f9647c239c465079f083f260d3b"
+    },
+    "addons/gut/version_numbers.gd.uid": {
+      "size": 20,
+      "sha256": "bf6335b66b1f6d94d0c9ddb54b316a113a921da6839b88db930af127eee945e4"
+    },
+    "addons/gut/versions.json": {
+      "size": 829,
+      "sha256": "3232e9472cbc4bb51daf344e06976161b86e9699560e866820a1dc78092e238c"
+    },
+    "addons/gut/warnings_manager.gd": {
+      "size": 5217,
+      "sha256": "39134853014a98eca08e31cea553de64b8c5e7a00ab799dd664933ab55ef4b9f"
+    },
+    "addons/gut/warnings_manager.gd.uid": {
+      "size": 20,
+      "sha256": "fc3374ebf126e113962225b7252df80aa6dd837743dce1e3149aa232828aa6cb"
+    },
+    "arena/actor_light.gdshader": {
+      "size": 1918,
+      "sha256": "5c50304c09484b47eb574cc6c4368a4d4ef68b9da1c7be3b9c9ca7c616b2a274"
+    },
+    "arena/actor_light.gdshader.uid": {
+      "size": 20,
+      "sha256": "09ace6a85ed0e59e8d6e68afcf883482cdcedcd799ecfbbaca5d84395af24a09"
+    },
+    "arena/background_weather.gdshader": {
+      "size": 321,
+      "sha256": "50f20edcc4d8a6259c0d0d987cb6acd516011785256213fbbe741a0c811850ba"
+    },
+    "arena/background_weather.gdshader.uid": {
+      "size": 20,
+      "sha256": "80a27533b8fbc04e0f670d92d9ac340d0a0af64f8a624f367a0653304728dd51"
+    },
+    "arena/field_grass.gd": {
+      "size": 5357,
+      "sha256": "7966f59bdb8bcfc6df37f01c36f11f2624cc61222fa626c6d399b7b51d4d3ebd"
+    },
+    "arena/field_grass.gd.uid": {
+      "size": 20,
+      "sha256": "2716da444714e91e295017d458cb8de69e02180de9e83b78b752be375b8abb8b"
+    },
+    "arena/field_grass.gdshader": {
+      "size": 1848,
+      "sha256": "2d6305c0ae53e24844c263b9a6cbfea851d98ab03f6ac80aca757cbfe78fdfa7"
+    },
+    "arena/field_grass.gdshader.uid": {
+      "size": 20,
+      "sha256": "31f11920bf9575fa4240328ada3b913e19ad8afadf6f1ba8e489ddeb7084f139"
+    },
+    "arena/field_grass_fallback.gd": {
+      "size": 2294,
+      "sha256": "fca3bb92058949898e2c44e9a21fe5490a70850314c3b70c94b2c236fec27e88"
+    },
+    "arena/field_grass_fallback.gd.uid": {
+      "size": 19,
+      "sha256": "95fb8eb899f0ae35727a53ec915c03d3658465856b86b873b2c43fa061466a52"
+    },
+    "arena/field_grass_fallback.gdshader": {
+      "size": 607,
+      "sha256": "46253ebd7847f83ee684c49a6136534a39479d599dec46fd0752f5bf795e0fd5"
+    },
+    "arena/field_grass_fallback.gdshader.uid": {
+      "size": 19,
+      "sha256": "e995cf280eef6153b22589348bb62cc0d0b43a50ae864ac9db5badfdf5fe38c9"
+    },
+    "arena/map_catalog.gd": {
+      "size": 413,
+      "sha256": "3e3ab982f22d80c39281c787c2226864f7a08f144626a2d9ee61cb24d2c7f866"
+    },
+    "arena/map_catalog.gd.uid": {
+      "size": 19,
+      "sha256": "2231d59c3d174b7d3a2cf6919383f5ea6b53e87bb3ba1542a5a67f9f39c3b24c"
+    },
+    "arena/map_environment.gd": {
+      "size": 18715,
+      "sha256": "a263ac1ae525f25b4a4f1eb114ebe3c43ed8231782d72507ec42eb0483145796"
+    },
+    "arena/map_environment.gd.uid": {
+      "size": 19,
+      "sha256": "6a75a45ed5dc516593215dc513ffedf52aa02842978a7977a1e1339016cff86d"
+    },
+    "arena/profiles.json": {
+      "size": 3661,
+      "sha256": "639ff31b1ef12e6a5e1616c7695bbd21e47d428154c6c04c74713ba1a29358bd"
+    },
+    "arena/weather_audio.gd": {
+      "size": 3023,
+      "sha256": "a0f5a1a228401d0c939fe611f720ffbcdd7673ad1279ba7dc8b28d9f1e414a9d"
+    },
+    "arena/weather_audio.gd.uid": {
+      "size": 19,
+      "sha256": "2ae60ccf5025bfb854bb4da86ff037f8c1614d274506b3af48dd784dc03eed1c"
+    },
+    "arena/weather_interaction.gd": {
+      "size": 5705,
+      "sha256": "88707c10f75032b57db8693166810b23fef0c9429054ce00527d7b2e3168b0ac"
+    },
+    "arena/weather_interaction.gd.uid": {
+      "size": 20,
+      "sha256": "96c7918f65421cdb7e7a13b5289d60c916d24f67ea5ea8c87271879bc9ab8079"
+    },
+    "arena/weather_particles.gd": {
+      "size": 2810,
+      "sha256": "69b9cc1749927edec972d2e54867d7445e7e07acca5f123b04d7e45e2a068587"
+    },
+    "arena/weather_particles.gd.uid": {
+      "size": 19,
+      "sha256": "8c6e00c5f326385e1c80d669a47eabe4b08957085ad490522834d8381d8a07ae"
+    },
+    "arena/weather_particles.gdshader": {
+      "size": 4059,
+      "sha256": "df036c393b1b6acb1b0c147cf23296f56f205d5a326a621c5e7e0d6a4cd7a628"
+    },
+    "arena/weather_particles.gdshader.uid": {
+      "size": 20,
+      "sha256": "6e16581aab2445426e06e338b0016639559d531a3f68cfed6c1eb6236cc4a581"
+    },
+    "assets/art/cosmetic_concepts.png": {
+      "size": 1476266,
+      "sha256": "3b71baedc7c20bed8910da6e30a38a0b07d300e2c2bfde326d44717f64077c2e"
+    },
+    "assets/art/cosmetic_concepts.png.import": {
+      "size": 966,
+      "sha256": "dbf4d5cd6ee8c5f9a38695e59777f2949cfb3aea8526ddfdc38ba8e6209e7a89"
+    },
+    "assets/art/README.md": {
+      "size": 583,
+      "sha256": "c61e7a2223c718ef088134f19595088ceeee9a155ef1577703e178c89c19bc41"
+    },
+    "assets/audio/blade_bind.wav": {
+      "size": 5336,
+      "sha256": "e8a2dd690666a15fede410bac5586b43981c3a53b62280a35711702481f79180"
+    },
+    "assets/audio/blade_bind.wav.import": {
+      "size": 500,
+      "sha256": "ddc6f417c25eed3b98531a7723715a20a841ebe23f653aa042f068cddeccd9f1"
+    },
+    "assets/audio/blade_block.wav": {
+      "size": 9746,
+      "sha256": "c55bbb5ec9003f6354d009ba932455f0c95c2c543aac5bcf82916966f6ebc6b7"
+    },
+    "assets/audio/blade_block.wav.import": {
+      "size": 504,
+      "sha256": "a995e8d96f3ab37f82d0a93f9d9be664bf9541fe0999b4797f7d23c07812ea78"
+    },
+    "assets/audio/blade_clash.wav": {
+      "size": 11068,
+      "sha256": "c2f8c1d445960b4733628e84bb265f176058ae9eaaa1cfe7723f053ed229cc32"
+    },
+    "assets/audio/blade_clash.wav.import": {
+      "size": 504,
+      "sha256": "baab44e877497c2bbce8e704477fb9ce5cfac5fac982561a7d8dfc854066ce19"
+    },
+    "assets/audio/bullet_reflect.wav": {
+      "size": 13274,
+      "sha256": "8a0c4411702e2123b17383a2f8cf59371f19b702857c63390b0c213f1bfa8299"
+    },
+    "assets/audio/bullet_reflect.wav.import": {
+      "size": 512,
+      "sha256": "a0b95064f000032d9e28f59daad3fb1b99a1117fa88b8a9c9a986792b22cec97"
+    },
+    "assets/audio/bullet_shatter.wav": {
+      "size": 7100,
+      "sha256": "3d5bb935354a8e32087d34369c2ee94c22c6260619f44d5891f9214bba680938"
+    },
+    "assets/audio/bullet_shatter.wav.import": {
+      "size": 512,
+      "sha256": "d10fe68187f9fb00e66a36e1600eefe2c1f8a8fd7c1f44e188973f4010425cf0"
+    },
+    "assets/audio/README.md": {
+      "size": 535,
+      "sha256": "a7e786428d812f991ca4cf8713ec639fdac3e336ed48ba505d81c7185721fa45"
+    },
+    "assets/audio/revolver_fire.wav": {
+      "size": 13274,
+      "sha256": "a4b28bc334ef527fc8135b43ca13103bf160e5119fdfec340e6153a20f9cd830"
+    },
+    "assets/audio/revolver_fire.wav.import": {
+      "size": 509,
+      "sha256": "9eb67670f22b1202355267365f64976431c54c5cd4deb5b623254e18fb52b80f"
+    },
+    "assets/ui/symbols/back.svg": {
+      "size": 707,
+      "sha256": "65fec313f734b93eddc6144d6e38c4451cd4ec213aa5d6750dacbe9708fafa7d"
+    },
+    "assets/ui/symbols/back.svg.import": {
+      "size": 1031,
+      "sha256": "20083af9afb1c16066dcdf8c20da2a7946851bb53decc53678ad01b6afaac347"
+    },
+    "assets/ui/symbols/check.svg": {
+      "size": 720,
+      "sha256": "2dc871de4b39789df69cd7666117c483f5a5c3b5bf543ccf05e9fea346320b99"
+    },
+    "assets/ui/symbols/check.svg.import": {
+      "size": 1034,
+      "sha256": "1d3d41839b9a20c399537b26b21f466e255cc0017c33477ab382b2a791defd05"
+    },
+    "assets/ui/symbols/clock.svg": {
+      "size": 858,
+      "sha256": "6101f0328763270496f3c96bd587df8fb9c7fb6b65795362a0044620b1b7f948"
+    },
+    "assets/ui/symbols/clock.svg.import": {
+      "size": 1033,
+      "sha256": "d26ea4dfdf8225d1fb8bcb8067696d24b37ac17004847841acf7847dbde627e9"
+    },
+    "assets/ui/symbols/close.svg": {
+      "size": 728,
+      "sha256": "7be4d8a5f95ec9ff633a1a10bec4dd1a8d8532f89b5509025037d509090f1a83"
+    },
+    "assets/ui/symbols/close.svg.import": {
+      "size": 1033,
+      "sha256": "1188ef565a4c7e5eb81191c8ee0ba55f02e071fe73f79b1741e7a3a0d51bfa8d"
+    },
+    "assets/ui/symbols/controls.svg": {
+      "size": 950,
+      "sha256": "13c3cb78f5fe1f993933cabc787c60d14ef32dd1ec47954c40d2b2fc16243652"
+    },
+    "assets/ui/symbols/controls.svg.import": {
+      "size": 1043,
+      "sha256": "66c56db99c40cbbe1db4935dfb0c8203d268bc9e1425c5fb75907c88ee49a796"
+    },
+    "assets/ui/symbols/dead.svg": {
+      "size": 863,
+      "sha256": "64be71785b3a0239e6fd3840e7198bcef179d41bf70c2e247f09326b28237273"
+    },
+    "assets/ui/symbols/dead.svg.import": {
+      "size": 1031,
+      "sha256": "343d26c2785540f89adbef5c61545492353b736f2e6719f610a76ec8cfcb8e50"
+    },
+    "assets/ui/symbols/difficulty.svg": {
+      "size": 796,
+      "sha256": "7453e22f3990a36398d5c1c2dfde569b2ee42c1d958cfb0f10309a26ca4da698"
+    },
+    "assets/ui/symbols/difficulty.svg.import": {
+      "size": 1049,
+      "sha256": "6b152ad63fb86a8810a9872ffd60a7beb604a13ef3b1986838802e596969937b"
+    },
+    "assets/ui/symbols/exit.svg": {
+      "size": 801,
+      "sha256": "10a1dc1235889fd1b92c1a704579a558ee55d0179b2ec28f89d0ab911bc72768"
+    },
+    "assets/ui/symbols/exit.svg.import": {
+      "size": 1030,
+      "sha256": "ca12d28697b5e8604f901c941e0e498e4500db7d7b30f1995455cc924e1a4600"
+    },
+    "assets/ui/symbols/gear.svg": {
+      "size": 1320,
+      "sha256": "6370f20d3214ac7da7e125353c8bc234a6b4675e87ec0ae38178732e6e2a68f7"
+    },
+    "assets/ui/symbols/gear.svg.import": {
+      "size": 1030,
+      "sha256": "f187db3008adc303faf437547135972e86e32a41c72b4e57dd68a9333244bab2"
+    },
+    "assets/ui/symbols/info.svg": {
+      "size": 819,
+      "sha256": "65e9ffd8961a25f6ed6dc4cda8e644c967d2ebdd2be41c0d00135d964100ae05"
+    },
+    "assets/ui/symbols/info.svg.import": {
+      "size": 1030,
+      "sha256": "049cd48a3864907414006a33cdf43c74020ae9b28d55668f7224ce524456d3be"
+    },
+    "assets/ui/symbols/lan.svg": {
+      "size": 894,
+      "sha256": "039d690cf403ee486856f3a96142212796399b4ea12f78ab44e39255943d6a23"
+    },
+    "assets/ui/symbols/lan.svg.import": {
+      "size": 1027,
+      "sha256": "f349391ee1d3a9226b922bd8f1dccb137fe1d4785af6bc9ab5e98c7c7f4088ba"
+    },
+    "assets/ui/symbols/lock.svg": {
+      "size": 841,
+      "sha256": "392623db327d9277e9064c5011c6f3a2440d48651c1809d960db1da38cce820b"
+    },
+    "assets/ui/symbols/lock.svg.import": {
+      "size": 1030,
+      "sha256": "e3d9ed565d8c0eea5138a28c907873d7a64ac25fe0de01c8a38660c1afe9eaf8"
+    },
+    "assets/ui/symbols/pause.svg": {
+      "size": 744,
+      "sha256": "e0211473b8f3bf3101b5914836917509f885f608a1004c32323169e22df529a8"
+    },
+    "assets/ui/symbols/pause.svg.import": {
+      "size": 1033,
+      "sha256": "e09d7c2534bf5354a2482c8585a467a473d2a6d7b2b2d27110d5ca927b1bec57"
+    },
+    "assets/ui/symbols/picture.svg": {
+      "size": 856,
+      "sha256": "71e2807489994b78cc692e9f01f419b88f3715ffd4e86f77ea375619bf3f0bc9"
+    },
+    "assets/ui/symbols/picture.svg.import": {
+      "size": 1040,
+      "sha256": "fea8e90fd4f940d8c9dcfb68c3c34dc720a1a827a6cb2d5de3785fe3ec9b0b07"
+    },
+    "assets/ui/symbols/play.svg": {
+      "size": 824,
+      "sha256": "0b351e694f3a193bbf4ad99e876e3afea97b7c9fa0e4d46d8bbd7ca3f1e42f54"
+    },
+    "assets/ui/symbols/play.svg.import": {
+      "size": 1031,
+      "sha256": "8758c13503227d5afc83b09bbf5cef76ea59371ca34e3635a1b60d025d0aa158"
+    },
+    "assets/ui/symbols/practice.svg": {
+      "size": 947,
+      "sha256": "adcc62462366b2c09055a7fff4dbf4e75f1715e0ddfdb54b4e0934fb38a19395"
+    },
+    "assets/ui/symbols/practice.svg.import": {
+      "size": 1043,
+      "sha256": "59d79e32e67c8bf35e66fe906e09ab138adacd02bdb2e25620bbeec572ff77da"
+    },
+    "assets/ui/symbols/README.md": {
+      "size": 935,
+      "sha256": "3520fcc95e292a1ff4c3f994c2d79ebeb4f7d8da872f2aca35341a5487042752"
+    },
+    "assets/ui/symbols/reload.svg": {
+      "size": 824,
+      "sha256": "209d02bc74acffebb6c4e9ae76d17f19f74a4ef59374685676d1822a2c4c9392"
+    },
+    "assets/ui/symbols/reload.svg.import": {
+      "size": 1036,
+      "sha256": "11e07af049e59f1faaf34e3dfeb0abf1d3db66c8a079a5940a78ef716af87d7b"
+    },
+    "assets/ui/symbols/restart.svg": {
+      "size": 811,
+      "sha256": "f951238ae71b61289f80e83fedfc73d8a9907bfc164859bc71a1354aa1080b28"
+    },
+    "assets/ui/symbols/restart.svg.import": {
+      "size": 1040,
+      "sha256": "89f0cdda605031bd1c07e6cf6332e161d60ad3bbcbcdd5164cb7b77bf54289a4"
+    },
+    "assets/ui/symbols/walk.svg": {
+      "size": 832,
+      "sha256": "d69b06879bd3a7c8a275d9928fceb75a3817aded717efbee9d5a9b712a69a05b"
+    },
+    "assets/ui/symbols/walk.svg.import": {
+      "size": 1031,
+      "sha256": "4829209d654ad318796306da274d8407e4c4c525bb609272940efa2375ea7b05"
+    },
+    "assets/ui/symbols/wound.svg": {
+      "size": 808,
+      "sha256": "52fce7219616aba6d91c8e6ac201a31b0ea2800ad465b1bf64f7f4f9b8391a63"
+    },
+    "assets/ui/symbols/wound.svg.import": {
+      "size": 1034,
+      "sha256": "140d5ff228eb536e72ba4859f25da30654abbf99fba98755d00727e6ca503727"
+    },
+    "assets/upstream/distant_platforms_1.webp": {
+      "size": 9810,
+      "sha256": "257721d65a4b7f56db0154437a8a99e8cbe944579a480b3e11ca06d89a5d8325"
+    },
+    "assets/upstream/distant_platforms_1.webp.import": {
+      "size": 980,
+      "sha256": "19b490a293705ea167db5a8b78112abfcb98d4bdce5572daef97dad059508e29"
+    },
+    "assets/upstream/distant_platforms_2.webp": {
+      "size": 9116,
+      "sha256": "ba2cb030ebccb03872b4d8733e8006b1da6291f2e92a8596df26d2a565714713"
+    },
+    "assets/upstream/distant_platforms_2.webp.import": {
+      "size": 980,
+      "sha256": "7a25e93ad4753ca2f98bd0aeebfeb70cf4a0e097446c41c28bd5995a5d3d0dfc"
+    },
+    "assets/upstream/hit.wav": {
+      "size": 71932,
+      "sha256": "1f99a57d134296273ece891ec3e557920cf371545b89acafc434f1265d9502f5"
+    },
+    "assets/upstream/hit.wav.import": {
+      "size": 482,
+      "sha256": "5204baf9e06640ce3fa11c7b343de8cf6ae362b7c4ab4c74cf349e8a023acd82"
+    },
+    "assets/upstream/icon.webp": {
+      "size": 844,
+      "sha256": "ff6ca4a96d890b719b3a76711c308a0daded409dfff3fd8647a6db37bdfb2651"
+    },
+    "assets/upstream/icon.webp.import": {
+      "size": 935,
+      "sha256": "51209b30cc51952ca334a0478495ea38e96c3e43852717b07d886143e284f751"
+    },
+    "assets/upstream/robot.webp": {
+      "size": 13070,
+      "sha256": "8b542410d2487dbfd0576a3422aa0030e6ae3189946121ff2c75448f74960549"
+    },
+    "assets/upstream/robot.webp.import": {
+      "size": 938,
+      "sha256": "062b4c0a610ae14d5b4a4cd6b241b04bc3fb57e59bc560e9248060f8ca0a5408"
+    },
+    "assets/upstream/shoot.wav": {
+      "size": 78888,
+      "sha256": "8e1ff937aa3441a12f8b7f76ae0453fa6a57ca57616b3c8f8acc5e1f5b087ab1"
+    },
+    "assets/upstream/shoot.wav.import": {
+      "size": 489,
+      "sha256": "7210d86c8fb7f5dcaafdab7cce5cd87dcd0dae9f7b86f05e8b52edca5aa24680"
+    },
+    "assets/upstream/sky.webp": {
+      "size": 26934,
+      "sha256": "a252e8ab08e1457c5e59955849ac63f0e7339ab947d5f13a144399c56821729d"
+    },
+    "assets/upstream/sky.webp.import": {
+      "size": 932,
+      "sha256": "5310ae344e8f98c04240fcacedb5cb181c92bd7b90c509afb160ac042dfd3afd"
+    },
+    "assets/upstream/tiles.webp": {
+      "size": 10654,
+      "sha256": "14ec18086584ca5a01105d49e92ebda59fc64933a2a289b4a10ecfffbae12e8c"
+    },
+    "assets/upstream/tiles.webp.import": {
+      "size": 938,
+      "sha256": "35d3078e3dbbda40876940f937f00e8cfbe03a2b0d8790564f982d309d7b5aa1"
+    },
+    "core/blade_gesture.gd": {
+      "size": 3825,
+      "sha256": "b682ece2bebb36dfb4ddc6b044b9862b35a0ad79a6e994751889987140698bcd"
+    },
+    "core/blade_gesture.gd.uid": {
+      "size": 18,
+      "sha256": "3218fa0016ce34a8bd8847bf096e3563a6e42412060d94d477005828de9aa4d6"
+    },
+    "core/blood_spray.gd": {
+      "size": 6629,
+      "sha256": "e7dc0a2ee7fb1bac0c61c6c6a7fa0fffb743ca87a3a48a7fbbd623552609e6b2"
+    },
+    "core/blood_spray.gd.uid": {
+      "size": 19,
+      "sha256": "ae2cdab70b9fd5f6a212864f8903f33c04cb78e81eb26720d80ff0cd1c172ce9"
+    },
+    "core/combat_state.gd": {
+      "size": 27220,
+      "sha256": "dcdd7d0596cd01c6ae3bbe9afb9453ba78d9d26e4de1da8c9de56a01a7850d64"
+    },
+    "core/combat_state.gd.uid": {
+      "size": 20,
+      "sha256": "e1d3b6ff0b00c14501b97cbad0dfbadcdcff31cc405c6ad052e179deb9f9c996"
+    },
+    "core/corpse_body.gd": {
+      "size": 39814,
+      "sha256": "374a5997c3472ef4711265b6fae535cc3993a8e824d189b74ab0e541e391d350"
+    },
+    "core/corpse_body.gd.uid": {
+      "size": 20,
+      "sha256": "1a991989947997cd0843ca79dbc933e0e1ebe7fb7e6d5058ef8f0f2e310f64be"
+    },
+    "core/corpse_geometry.gd": {
+      "size": 2326,
+      "sha256": "e31232a961aa873e8fe290d6119d5eeb10a25033954140e132be22230ec813fd"
+    },
+    "core/corpse_geometry.gd.uid": {
+      "size": 19,
+      "sha256": "d60b455755af2b1f0c457f493324d215285d2b437f7b0e5a46d06c51ee62361c"
+    },
+    "core/cpu_difficulty.gd": {
+      "size": 2373,
+      "sha256": "669631cc1eff52726ce3b68cca3393db5d3d596210e576daf5a4f50603d7475a"
+    },
+    "core/cpu_difficulty.gd.uid": {
+      "size": 19,
+      "sha256": "307c2ede0b6590fe989337ac3f754b9dd839103885f3e9260bc410f1b26b573f"
+    },
+    "core/cpu_input.gd": {
+      "size": 30733,
+      "sha256": "edcd59af0d68bda1c3848e30af3516aed056286e2e90da33c6506261a07d7810"
+    },
+    "core/cpu_input.gd.uid": {
+      "size": 20,
+      "sha256": "e36efdc6cbd1974eca68c1841cca7f5a9b9ed191ae1ec995a54900076ec74b0a"
+    },
+    "core/cut_damage.gd": {
+      "size": 4405,
+      "sha256": "fc0b6bb38593c79cb8ee857b731305faf47305e3938bea3d1e9311746496f6db"
+    },
+    "core/cut_damage.gd.uid": {
+      "size": 20,
+      "sha256": "2ad1b2725fb230fd1f2df36444c5ff86173c9a1f94ed6fbed67864a36bae587b"
+    },
+    "core/death_animation.gd": {
+      "size": 3187,
+      "sha256": "b95c8fdf38cc1bd65932fbcc71c1bfbf55c76603bd313601cb58dec9117d3ec6"
+    },
+    "core/death_animation.gd.uid": {
+      "size": 20,
+      "sha256": "fa0d86b3b50c3c9ea30ae3f54dc8e7e07066ae6363fb212274696ad5b37563e6"
+    },
+    "core/duel_simulation.gd": {
+      "size": 35038,
+      "sha256": "54b9fc474016daf4c1b7d02f514125bc77015373899fc1cc5e6903284398b568"
+    },
+    "core/duel_simulation.gd.uid": {
+      "size": 20,
+      "sha256": "ba1665e6e98334d3dfa3e9a97954c4adaddf03575fccfee483dafde9d24c66bf"
+    },
+    "core/footwork_gesture.gd": {
+      "size": 5528,
+      "sha256": "7a3abe598b4f1aaea1af8ffe27b1d8a9a7e7c78dd8f9da488ed68c4da6675fd4"
+    },
+    "core/footwork_gesture.gd.uid": {
+      "size": 20,
+      "sha256": "2162475a9511f59e12f2bd341d42861931ef981aa5ac3038af3e54a318eb8d17"
+    },
+    "core/gun_motion.gd": {
+      "size": 1617,
+      "sha256": "c7494e66f1b0f9b4f936c542aa7555dab34177f17f747f7dcc9657e1a14e191f"
+    },
+    "core/gun_motion.gd.uid": {
+      "size": 20,
+      "sha256": "60e5b2e64c6f7108e4cb4c1ec6d4b8636aff9c58f6ca635b13c6f383a4e983e0"
+    },
+    "core/projectile.gd": {
+      "size": 2088,
+      "sha256": "b37e715f4a409fcafa8a4e48f227288470205ceaba869e2df9584da4d34708ed"
+    },
+    "core/projectile.gd.uid": {
+      "size": 20,
+      "sha256": "5de2398bc7dfa09c179cb75b16ee6143988f444df80d5221b3821aca6a01c242"
+    },
+    "core/reference_sound.gd": {
+      "size": 1819,
+      "sha256": "1cb025da1e83c79663097a29bba877e9258c1c476af329654836868b24e632b0"
+    },
+    "core/reference_sound.gd.uid": {
+      "size": 20,
+      "sha256": "2d8eb5afb28e49e4c47a16daf7cc7ee0d3b34d1f2e61acddb4c347b6f88b2dce"
+    },
+    "core/reload_motion.gd": {
+      "size": 1735,
+      "sha256": "666d4d095f96ee67cb38390ce129cfd37de4da41d65d6d29dbcfeb5b039c8028"
+    },
+    "core/reload_motion.gd.uid": {
+      "size": 20,
+      "sha256": "bd7e4c7427ba654236e79461867f3f244ea4f786399920978667a2a9d24f4c42"
+    },
+    "core/round_presentation.gd": {
+      "size": 1469,
+      "sha256": "28e6fe5a51a7ec0c8cc9262b033211fb9fe3697a1a19312946f8f6f4a7aec004"
+    },
+    "core/round_presentation.gd.uid": {
+      "size": 20,
+      "sha256": "522c7bf523a24ec76c8b6c445d9e4e62d003368290bd61302523806e71ba5a89"
+    },
+    "core/round_state.gd": {
+      "size": 2421,
+      "sha256": "3bc47c156b6d1dd92e1bd832810fe37e2ac04f8ffe69906682463064afd6df09"
+    },
+    "core/round_state.gd.uid": {
+      "size": 19,
+      "sha256": "1d7691fa858af9cf6a29506f19dff7f1fec69c129f42847bf5288484bb85f97d"
+    },
+    "core/sword_geometry.gd": {
+      "size": 14118,
+      "sha256": "450c0ed41053e2b859a3d3e4e14aebded13f46c99236ad54804fa9786a71e293"
+    },
+    "core/sword_geometry.gd.uid": {
+      "size": 20,
+      "sha256": "fba4999ddff179f1119697476232131d43e91e676816c40d4a1cf8dfbff20235"
+    },
+    "core/sword_motion.gd": {
+      "size": 12252,
+      "sha256": "7c3ea75c861a1049cdf7f03fb94758e326dba47bce9bcfa230ec19f90e4290c4"
+    },
+    "core/sword_motion.gd.uid": {
+      "size": 20,
+      "sha256": "b21dbf49c754bc78d873441787337ac287a808252c5f37ca661a9aa9b320f524"
+    },
+    "core/training_input.gd": {
+      "size": 3031,
+      "sha256": "305a4e3786c06b73803b0571b6960097f1309cacb34ff9de57c3f4361308fead"
+    },
+    "core/training_input.gd.uid": {
+      "size": 20,
+      "sha256": "a83fc931e6280c88223362cc2cc961fb077bf7321a6ba03d733d589f4908550a"
+    },
+    "core/tuning.gd": {
+      "size": 4629,
+      "sha256": "3313b5c8d0d77d2e02a531339c44c8cafab2b07608869ffd3fe5ffd3b755e169"
+    },
+    "core/tuning.gd.uid": {
+      "size": 20,
+      "sha256": "aca1bbfd17fe20da9c5025619534589735c67d8fb787d7a351ad5ab10199320c"
+    },
+    "docs/public-build.md": {
+      "size": 2665,
+      "sha256": "02d5e7643503a75eefee30b8debff410afdfc6d001d8c12881a7171db0267d2f"
+    },
+    "export_presets.cfg": {
+      "size": 1590,
+      "sha256": "6d61940e2d82703baddc44cc6150f1d7d5071ec9cbffddbe3458d723c9342f68"
+    },
+    "fighter/action_art.gd": {
+      "size": 3922,
+      "sha256": "8e099f8ca0090da07c603210cad9cccf7a285fa29a0531720caa9900e70f9c9c"
+    },
+    "fighter/action_art.gd.uid": {
+      "size": 19,
+      "sha256": "223b7d5e1dad4358c4ab70c0bf3b8a45fc1f288d59db0dabdb1354ade0756677"
+    },
+    "fighter/corpse_mask.gdshader": {
+      "size": 1059,
+      "sha256": "aa267a384e57dddf49c73093af1bcaa7382963fd2f2cbabda13250e328b1a06b"
+    },
+    "fighter/corpse_mask.gdshader.uid": {
+      "size": 20,
+      "sha256": "2574eb61e00d0c226095f0a1d9c7544cb5f94482e94c0c3b0664c845b654c016"
+    },
+    "fighter/corpse_view.gd": {
+      "size": 7054,
+      "sha256": "9cb91dd4b53e426dfca8d357e66a74bd86e63f61471a59cd99c0df950aca9c03"
+    },
+    "fighter/corpse_view.gd.uid": {
+      "size": 20,
+      "sha256": "3836eeaa2f7d7eacecc887e018af44e81efd3849ca97879aa1104663d4b62555"
+    },
+    "fighter/death_view.gd": {
+      "size": 7784,
+      "sha256": "7615bbd4c0f4b9549885a6b56124d76920c69a1f15c2d2b94569b620c266835c"
+    },
+    "fighter/death_view.gd.uid": {
+      "size": 19,
+      "sha256": "0bf534be1a83e7c2190c6583f3f6d534e4f75d7f93a5936be8bdab1d505c25bd"
+    },
+    "fighter/dust_palette.gdshader": {
+      "size": 979,
+      "sha256": "c58c121630a2e1c936537de687cb27f9c7160e3e358a808c6394b4a07b4e944c"
+    },
+    "fighter/dust_palette.gdshader.uid": {
+      "size": 20,
+      "sha256": "5fefaea56316caadd7b9f061525ab7d34f886f4a3241da7f18bdd289104b4ea5"
+    },
+    "fighter/dust_palette.gdshaderinc": {
+      "size": 595,
+      "sha256": "b8b410045b3beb0a7a18f1c8c9a6b3588e66389c25a14d84b8aa943663cf797b"
+    },
+    "fighter/dust_palette.gdshaderinc.uid": {
+      "size": 20,
+      "sha256": "941285349815fc33690bd87d041f90e0d9dbfe5ad44efd7c09eee392e9ea96b8"
+    },
+    "fighter/dust_palette.tres": {
+      "size": 176,
+      "sha256": "4ab7f9efb73024de37e1dbf5f93fda410217a5b061a8179ec7ea90c7cbcf4ade"
+    },
+    "fighter/evade_echo.gdshader": {
+      "size": 336,
+      "sha256": "632b3813edbe27e9614108e84c329aed22d600a71ffc421c40f7c5c490c0ca68"
+    },
+    "fighter/evade_echo.gdshader.uid": {
+      "size": 19,
+      "sha256": "c3e793827db9484851c2f48eec54a7cdddda60cf96be4d8ddc265de6ed44cd62"
+    },
+    "fighter/fighter.gd": {
+      "size": 11589,
+      "sha256": "c8b4874b781319864001439ab6c2e4a55bc1a6599b398570782bc8995e4de217"
+    },
+    "fighter/fighter.gd.uid": {
+      "size": 20,
+      "sha256": "272393d046b5e86de232d5899d7a0ec12c38291cf93aacbc2db693c3880b7645"
+    },
+    "fighter/gun_art.gd": {
+      "size": 1279,
+      "sha256": "39db7969063a2941ddfe2474b5955454dd0906a0086b229a083a2dd412494e56"
+    },
+    "fighter/gun_art.gd.uid": {
+      "size": 19,
+      "sha256": "6b07012271f6c924fb88082805809cb80b14f8679bbaf710535aa5b7fd78d0ef"
+    },
+    "fighter/identity_marker.gd": {
+      "size": 1001,
+      "sha256": "63c058914d1180d44f217799dd4c44787ede8f837da71dad246e7c7576d394a4"
+    },
+    "fighter/identity_marker.gd.uid": {
+      "size": 20,
+      "sha256": "4efc0b93382b7c7f80bcfc4fa92f5b78574c1dc359c485ff5760d272b48b26af"
+    },
+    "fighter/opening_art.gd": {
+      "size": 909,
+      "sha256": "0fc95435fc44210336bf5f6bbaca0a6602a63cea89668b05a9e9a9a062cbc905"
+    },
+    "fighter/opening_art.gd.uid": {
+      "size": 20,
+      "sha256": "53ffd9c034c795aff6b238633bf980141757eee915edffc4c726630d97cd4248"
+    },
+    "fighter/reference_art.gd": {
+      "size": 3579,
+      "sha256": "c232105959238a4e7c0448006611b52873af12f7466eae708d7ff386ffd2c31b"
+    },
+    "fighter/reference_art.gd.uid": {
+      "size": 20,
+      "sha256": "981eb7000a515e991f36e9a17eb3e15d1bdaf928be49123c632bddf28c0cb4ea"
+    },
+    "fighter/reload_art.gd": {
+      "size": 1771,
+      "sha256": "3faac8733fd97139896499ee0de612d793a1f8f002fd5fac8aa600d07bc504cf"
+    },
+    "fighter/reload_art.gd.uid": {
+      "size": 20,
+      "sha256": "73edcbfea2369b77a8cd4e8fd4d714070dc04b5b6b158b1da93b829c20e6406b"
+    },
+    "fighter/steel_finish.gdshaderinc": {
+      "size": 1701,
+      "sha256": "628b2126decbb54d02e44b7564ff4cea52d360f849bb8c5dce1fed81e1d4b45d"
+    },
+    "fighter/steel_finish.gdshaderinc.uid": {
+      "size": 20,
+      "sha256": "8742c67e228f001b5354814cbf0f68cb3013165d3e2a6b4a8ef5baf743a4b713"
+    },
+    "fighter/surface_finish.gdshader": {
+      "size": 913,
+      "sha256": "2beabcfaefc1a9ff0d91d4c445ed34d312b84fe7b6e78af7cc5a67751f1f82fd"
+    },
+    "fighter/surface_finish.gdshader.uid": {
+      "size": 19,
+      "sha256": "50f072cb4fc8d1b6deb69f737aa18420e34921809888fc96fae2a010afb278ca"
+    },
+    "fighter/surface_finish.tres": {
+      "size": 178,
+      "sha256": "c2d54e10c62f35990dbb41281d502302afae76146b6a99d28cc38fa89fe488fb"
+    },
+    "fighter/wardrobe_art.gd": {
+      "size": 6909,
+      "sha256": "c654bff53b73e800630ee0475d7cdeb14347219f28b3b4d2452d4a6d9d133a16"
+    },
+    "fighter/wardrobe_art.gd.uid": {
+      "size": 20,
+      "sha256": "bf03fcaf2a9a8527dfd9ef479fcc2452cdb79d7335eb6c938f383a24c15e8bb7"
+    },
+    "fighter/wardrobe_warmup.gd": {
+      "size": 1593,
+      "sha256": "96e6a5ab1273a1649cab7aa707a042d1bc1496d6b9b0eeee3e83f20f874959fe"
+    },
+    "fighter/wardrobe_warmup.gd.uid": {
+      "size": 19,
+      "sha256": "d0bf4c1c1082b8f8decfdc9c7fc3e2c96986b8b56c62d4d05c41c93689591acf"
+    },
+    "fighter/web_evade_art.gd": {
+      "size": 3079,
+      "sha256": "13a40709234a2a2f8c2c144418cfad3981d19482d8a26d6698c84fcbf2f4ead9"
+    },
+    "fighter/web_evade_art.gd.uid": {
+      "size": 19,
+      "sha256": "be1b7f22a85bf8abea6549a05de9ce8430c5e6231c92eecd6e6478326f5b3553"
+    },
+    "LICENSE": {
+      "size": 1066,
+      "sha256": "81199f672365e7f60428d29ab718524370fb7e7dada86ff14b0dcb6637c87b47"
+    },
+    "network/command_gate.gd": {
+      "size": 4427,
+      "sha256": "de9407b0c909ee2bfdb3dee29023a5aed91b673b8122b6f2a371062f8db4cf25"
+    },
+    "network/command_gate.gd.uid": {
+      "size": 20,
+      "sha256": "fe44606927fb6022f38b57cdce353465f6d2011b680c8c308349c9312e65f71f"
+    },
+    "network/room_session.gd": {
+      "size": 6293,
+      "sha256": "17e16df5521b2ff13c91d39fa88876ddb7871fe6f40aae5425816361df33ccab"
+    },
+    "network/room_session.gd.uid": {
+      "size": 20,
+      "sha256": "5d4535b2f261be89fbee09c9d60a1a6c14c7fdf9c2537cb33f4a6e13ffe60ec6"
+    },
+    "project.godot": {
+      "size": 1219,
+      "sha256": "9def4dbb2e1fa7cd9692ff663f1487a3123b1fa0d9087244618ba97b0341dc94"
+    },
+    "README.md": {
+      "size": 3566,
+      "sha256": "da589b529c992c1c2913f8163aa724a9c7ad4598672bd16e917186f32ab5e613"
+    },
+    "scenes/game_shell.gd": {
+      "size": 4956,
+      "sha256": "2923276b160f7215f1dc0e5f45b9b65e594227718a52b562a0bdd4db55acc8d1"
+    },
+    "scenes/game_shell.gd.uid": {
+      "size": 20,
+      "sha256": "6eb869d16f8c2ebd650b252507510046809430ce1b75494535a19da4500f00f6"
+    },
+    "scenes/game_shell.tscn": {
+      "size": 167,
+      "sha256": "70e7532b42e4d08688b70d4ccba54aa05f8364a2e77f2b537b2ef73f97db4bfa"
+    },
+    "scenes/main.gd": {
+      "size": 31649,
+      "sha256": "abca6bb3dc0315a29e160929ac3478af0a58951ab9aa501514829752810c15c3"
+    },
+    "scenes/main.gd.uid": {
+      "size": 20,
+      "sha256": "ff7db0d23f7a7f810669bf26588eac0262ed0501a6ab2041b598eb9cbbf3c8be"
+    },
+    "scenes/main.tscn": {
+      "size": 158,
+      "sha256": "eea56759d7492375dbc7167f436de245c6a3ad07fed9cc4addf35d2de291d57a"
+    },
+    "tests/test_combat.gd": {
+      "size": 9380,
+      "sha256": "4482bc7d95280056d054bd09229eeb900a718f050afeda744e8a9f03af6bfd82"
+    },
+    "tests/test_combat.gd.uid": {
+      "size": 20,
+      "sha256": "35fdcea8d1a9752adcd5329c0f4d792862a25b8813b1e813d2e3fd164678aecb"
+    },
+    "tests/test_command_gate.gd": {
+      "size": 3890,
+      "sha256": "650a34fba49ca266204f4218682c00b78d8b79c67bbffc74a9c56d014c26be30"
+    },
+    "tests/test_command_gate.gd.uid": {
+      "size": 20,
+      "sha256": "bb00dac9dd1e26a380c93901588bb258a0d024a08f22d7eb952f28cde63449bd"
+    },
+    "tests/test_footwork.gd": {
+      "size": 6076,
+      "sha256": "ced761e98bb55ed1b67d28ea844ba31b4eed4db912e12c05503af9d795fda616"
+    },
+    "tests/test_footwork.gd.uid": {
+      "size": 19,
+      "sha256": "0377e95c1e96583051fa60a676298e78eef1cdac46b30180d3118c4031e61b42"
+    },
+    "tests/test_gesture.gd": {
+      "size": 4787,
+      "sha256": "8f84da5d3ca826ff08d3382a73b6fd4008da1cf9801af172897ef0fda9f9d95d"
+    },
+    "tests/test_gesture.gd.uid": {
+      "size": 20,
+      "sha256": "0228836fbfdf9833ab621d41167937fd0ea13ac671c9b87509d59714dc2d29d7"
+    },
+    "tests/test_platform_targets.gd": {
+      "size": 852,
+      "sha256": "fe87e9be2892d2f7a87e230b7500cf25200e5f39fe98771a2c56f355ce026aab"
+    },
+    "tests/test_platform_targets.gd.uid": {
+      "size": 20,
+      "sha256": "2a9eb2672ce5d9daeda432084356abcc03edc67768aa0a1b627c28292ec9ff72"
+    },
+    "tests/test_public_release.gd": {
+      "size": 3053,
+      "sha256": "49efdbd1eb2c45d34d451fa28a2da6a44fda28a71519dbfeb5243a6c431117b6"
+    },
+    "tests/test_public_release.gd.uid": {
+      "size": 20,
+      "sha256": "dd85b762de27c14ac6b2d91a1ac8d47ed4df05cfe947bad9836c19783e1ffbde"
+    },
+    "tests/test_rounds.gd": {
+      "size": 1284,
+      "sha256": "8c6a6e09fcf43427f864452b63f2fea4c5dea44d1df0a9cfe540a69adea2c589"
+    },
+    "tests/test_rounds.gd.uid": {
+      "size": 20,
+      "sha256": "184819794b8f19f012a6455e2975c6e921c7c54847e90a73a0ca569dd76bc902"
+    },
+    "third_party/ASSET_LICENSES.md": {
+      "size": 1715,
+      "sha256": "12321d69b4b554419d21af80b2a0d1548435a7d19cf825fb33fbdaebfc757a82"
+    },
+    "third_party/godot/engine-copyright.json": {
+      "size": 114932,
+      "sha256": "0ae5fcccd50068557972c8d3e675e57c4cec2a25d1b302f103680043ae839ab7"
+    },
+    "third_party/godot/LICENSE.txt": {
+      "size": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    "third_party/godot-demo-projects/LICENSE.md": {
+      "size": 1134,
+      "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c"
+    },
+    "third_party/virtual-joystick/LICENSE": {
+      "size": 1068,
+      "sha256": "a87d4f6c9452b06953528059f3240d70808c5ed9b937913704f04532d58faa69"
+    },
+    "third_party/virtual-joystick/LICENSE.md": {
+      "size": 1068,
+      "sha256": "a87d4f6c9452b06953528059f3240d70808c5ed9b937913704f04532d58faa69"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "size": 2251,
+      "sha256": "25d706659d912be3dc46e0ea5aa85393fc43732ce2907001581432942db363f8"
+    },
+    "tools/build_android.ps1": {
+      "size": 2100,
+      "sha256": "d4a3ac40941c15e63a5b1b0f385343329afd9b4c7ffdf5eabd6d97cd1d578604"
+    },
+    "tools/build_combat_audio.py": {
+      "size": 2329,
+      "sha256": "3bc4b0ec847f748d22f962c88f981c5fd862be88bd67f4cdf4d8f80813e2ef74"
+    },
+    "tools/check_source.ps1": {
+      "size": 1464,
+      "sha256": "e4acf3323026e9e2fe0a3d84b3a9c8973cee66263c416f8db059c83216166c15"
+    },
+    "tools/package_public_release.py": {
+      "size": 13056,
+      "sha256": "125a512b98d0946ae39086211a8e7945db94033a428789703eb3c9a5c7e36883"
+    },
+    "tools/test_public_release.py": {
+      "size": 5740,
+      "sha256": "45c7fddc5ac3d8e14bf0df4215a9c4619d649e2853e36bb019449604d28de184"
+    },
+    "ui/battle_readout.gd": {
+      "size": 5128,
+      "sha256": "61626fef2e62fcf02251f36cd921d52704a406c1cc1542cf2083a8542685e35d"
+    },
+    "ui/battle_readout.gd.uid": {
+      "size": 20,
+      "sha256": "6048ef098b609f9545c2341b136379b45cde33b1f89bd4be3b44404359f1f17e"
+    },
+    "ui/firearm_icon.gd": {
+      "size": 666,
+      "sha256": "2c1f6aae2682e7b1423087d50456333d5caef43e94cb8349469ff0a887b92fff"
+    },
+    "ui/firearm_icon.gd.uid": {
+      "size": 20,
+      "sha256": "b51b875d0bf917c05fc20acc0fcc1e128e48c7197a499cae0c5a39fed1750239"
+    },
+    "ui/game_hud.gd": {
+      "size": 34555,
+      "sha256": "6309cae045bd2e3510311ac69727ae1d5955bc11ebab8e7661d69f209ebd8fb9"
+    },
+    "ui/game_hud.gd.uid": {
+      "size": 20,
+      "sha256": "f2a21c1dd1a5084b0751ca7895dc83163162273836fd1a73bcb68032c21f3879"
+    },
+    "ui/game_ui_theme.gd": {
+      "size": 2423,
+      "sha256": "603050281d631c8d34d871b20f47b5894dc9c66bc125f7b91397dfe0759616ca"
+    },
+    "ui/game_ui_theme.gd.uid": {
+      "size": 20,
+      "sha256": "cbef5200f102b618ec0f27f7573ee418d9bfdbabe2d53f2afe7da8e0253225b7"
+    },
+    "ui/gear_button.gd": {
+      "size": 790,
+      "sha256": "43981a0a07937a256fa0c5285e5f9be48861a62e8be3306fa5acacfe30ddc9c7"
+    },
+    "ui/gear_button.gd.uid": {
+      "size": 20,
+      "sha256": "6bdf9a235fbcd1f5f851c99ee568b74d14db26c4e0a5d8031b22c3d28a404622"
+    },
+    "ui/mobile_safe_area.gd": {
+      "size": 1136,
+      "sha256": "3591260c5c306f121430358f9f89e9e5fe94fe7de30fc9a3478149d77c3ae161"
+    },
+    "ui/mobile_safe_area.gd.uid": {
+      "size": 20,
+      "sha256": "724b09727aa2d29e160289578ce80fd673d025dce8b8b4f6c2c647b66b93c543"
+    },
+    "ui/start_menu.gd": {
+      "size": 6354,
+      "sha256": "13d699a795ee6d10acbe2d554a88855fd95571a3c8ac7eb9304c8b9a5a09ddf3"
+    },
+    "ui/start_menu.gd.uid": {
+      "size": 20,
+      "sha256": "03c27432cbd114d3344da9f6389f46ed519d6b172d5bcfad3f906b78219bb6f2"
+    },
+    "ui/symbol_button.gd": {
+      "size": 5064,
+      "sha256": "f4001741da82c3ec26284562a381187717c09cb66d227fea6d354513a801e786"
+    },
+    "ui/symbol_button.gd.uid": {
+      "size": 19,
+      "sha256": "6375e76d94101b56848466045742bc6c6b5098eac9336a11308a74cd59ba5bb2"
+    },
+    "ui/symbol_choice.gd": {
+      "size": 915,
+      "sha256": "26c7480c77605a354b8860d147b7a195d98e43e5532edc4cc5c8f40ed83fceef"
+    },
+    "ui/symbol_choice.gd.uid": {
+      "size": 20,
+      "sha256": "44b8116437611f8f6fae467f8fa3369cf7e24d93a2a69ccede47c77df703b795"
+    },
+    "ui/symbol_label.gd": {
+      "size": 1456,
+      "sha256": "638ef92d87f3c4c94195a1017393521633b8bef8dde6d3354ea0b5b0a91ccc51"
+    },
+    "ui/symbol_label.gd.uid": {
+      "size": 20,
+      "sha256": "0192a6b6858e317c21c45964062e9fc5e709542474fef349da44bff1cd6043f2"
+    },
+    "ui/symbol_toggle.gd": {
+      "size": 1019,
+      "sha256": "b12eacbd9f7d50e279c944c3c21addedfdad09fba8bbb7e3a512d401e2a44bb8"
+    },
+    "ui/symbol_toggle.gd.uid": {
+      "size": 20,
+      "sha256": "558d50b954f9425e89535e5b7ac630773e028aa3d1eebf1a5aa5cd5e8e537b61"
+    },
+    "ui/touch_controls.gd": {
+      "size": 22776,
+      "sha256": "772ee37b638772b7b1c886642252f275e556e08373edcecc41e0d9d24f9a6a4f"
+    },
+    "ui/touch_controls.gd.uid": {
+      "size": 20,
+      "sha256": "1590bb3005444b0f30005eb330f6315c40e89c8504010c7093de5c47e8d5dfc1"
+    },
+    "ui/ui_symbols.gd": {
+      "size": 2670,
+      "sha256": "936a4658377dd650ea7a8fdb831232b48b05d275216bcb19a5360d4331f4d15b"
+    },
+    "ui/ui_symbols.gd.uid": {
+      "size": 20,
+      "sha256": "1b3685ebdac847a92a1e090af77c5f4f9760ae8f6b754ca769cb2cf413ef21d7"
+    },
+    "ui/wardrobe_panel.gd": {
+      "size": 6884,
+      "sha256": "2c466edc82ddd53f71a13c99a5f28083e35bfd2a8f57b3b76f446aed3d27426c"
+    },
+    "ui/wardrobe_panel.gd.uid": {
+      "size": 20,
+      "sha256": "04d62d0d164093e923c8aed30f5f15f6dff505a55240c53117d466ad924811b9"
+    }
+  }
+}

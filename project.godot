@@ -1,0 +1,42 @@
+config_version=5
+
+[application]
+config/name="刃与硝烟 · 开源版"
+config/version="0.29.24"
+run/main_scene="res://scenes/game_shell.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/upstream/icon.webp"
+
+config/use_custom_user_dir=true
+config/custom_user_dir_name="blade-and-gunpowder-public"
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[physics]
+common/physics_ticks_per_second=60
+2d/default_gravity=980.0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.025, 0.04, 0.065, 1)
+
+[input_devices]
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[distribution]
+original_costumes_only=true
+
+[editor_plugins]
+enabled=PackedStringArray()
